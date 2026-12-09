@@ -30,6 +30,7 @@ DSC54	human	Q569H4	PRR16	Q569H4	14	52	Protein Largen (Mesenchymal stem cell prot
 DSC92	human	Q9NPE2	NGRN	Q9NPE2	75	549	Neugrin (Mesenchymal stem cell protein DSC92) (Neurite outgr	w
 DSCA-1	dictyostelium-discoideum	P02886	dscA-1	P02886	0	1	Discoidin-1 subunit A	
 DSCAM	human	O60469	DSCAM	O60469	36	329	Cell adhesion molecule DSCAM (CHD2) (Down syndrome cell adhe	
+DSCAM	ixodes-scapularis	A0ACM8EJS7	LOC120838732	A0ACM8EJS7	4	48		
 DSCAM1	fly	FBgn0033159	Dscam1	A0A0B4K823	2	30	Down syndrome cell adhesion molecule 1, isoform BX	
 DSCAM2	fly	FBgn0265296	Dscam2	M9PEK5	337	2380	Down syndrome cell adhesion molecule 2, isoform P	
 DSCAM2	human	Q8TD84	DSCAML1	Q8TD84	13	146		

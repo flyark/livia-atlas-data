@@ -877,3 +877,4 @@ RNASET2	zebrafish	B8XY56	rnaset2	B8XY56	0	2	Ribonuclease T2
 RNASET2B	mus-musculus	C0HKG6	Rnaset2b	C0HKG6	0	7	Ribonuclease T2-B	
 RNASEX25	fly	FBgn0010406	RNaseX25	Q9VSC3	26	247	Ribonuclease X25 (EC 4.6.1.19)	
 RNASEZ	fly	FBgn0028426	RNaseZ	Q8MKW7	0	6	Ribonuclease Z, mitochondrial (RNase Z) (EC 3.1.26.11) (Juve	
+RNASEZ	ixodes-scapularis	A0ACM8F4R0	RNaseZ	A0ACM8F4R0	0	1	ribonuclease Z	

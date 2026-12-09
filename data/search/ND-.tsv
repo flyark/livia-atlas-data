@@ -10,6 +10,7 @@ ND-24	fly	FBgn0030853	ND-24	Q9VX36	15	138	NADH dehydrogenase (Ubiquinone) 24 kDa
 ND-24L	fly	FBgn0036706	ND-24L	Q9VVF0	20	105	AT21479p (NADH dehydrogenase (Ubiquinone) 24 kDa subunit-lik	
 ND-30	fly	FBgn0266582	ND-30	Q9VZU4	34	143	NADH dehydrogenase [ubiquinone] iron-sulfur protein 3, mitoc	
 ND-39	fly	FBgn0037001	ND-39	Q9VPE2	20	140	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 9	
+ND-39	ixodes-scapularis	A0ACM8FK07	ND-39	A0ACM8FK07	0	1	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 9	
 ND-42	fly	FBgn0019957	ND-42	P91929	28	142	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 1	
 ND-49	fly	FBgn0039909	ND-49	Q9V4E0	30	130	Complex I-49kD (NADH-ubiquinone oxidoreductase 49 kDa subuni	
 ND-49L	fly	FBgn0039331	ND-49L	Q9VBR4	5	100	Complex I-49kD (NADH-ubiquinone oxidoreductase 49 kDa subuni	
@@ -25,6 +26,7 @@ ND-B14	fly	FBgn0033570	ND-B14	Q7JZK1	46	137	NADH dehydrogenase [ubiquinone] 1 al
 ND-B14.5A	fly	FBgn0025839	ND-B14.5A	O97418	19	117	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 7	
 ND-B14.5AL	fly	FBgn0037172	ND-B14.5AL	Q9VNT3	10	85	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 7	
 ND-B14.5B	fly	FBgn0031505	ND-B14.5B	Q9VQM2	35	113	NADH dehydrogenase [ubiquinone] 1 subunit C2	
+ND-B14.5B	ixodes-scapularis	A0ACM8DHR8	ND-B14.5B	A0ACM8DHR8	0	1	NADH dehydrogenase (ubiquinone) B14.5 B subunit	
 ND-B14.7	fly	FBgn0034576	ND-B14.7	Q7JYH3	29	93	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 1	
 ND-B15	fly	FBgn0033961	ND-B15	Q6IDF5	21	105	NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 4 	
 ND-B16.6	fly	FBgn0029868	ND-B16.6	Q9W402	23	129	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 1	

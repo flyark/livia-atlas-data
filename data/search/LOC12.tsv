@@ -35,6 +35,32 @@ LOC120103001	rattus-norvegicus	M0R5V6	LOC120103001	M0R5V6	16	382	Small ribosomal
 LOC120103024	rattus-norvegicus	A0A0G2K9E9	LOC120103024	A0A0G2K9E9	1	9	Ciliogenesis and planar polarity effector 2	
 LOC120103163	rattus-norvegicus	D3Z919	LOC120103163	D3Z919	4	11	Interferon 1ai1	
 LOC120103497	rattus-norvegicus	A0A0G2K606	LOC120103497	A0A0G2K606	4	77	General transcription and DNA repair factor IIH subunit TFB5	
+LOC120837051	ixodes-scapularis	A0ACM8EGE6	LOC120837051	A0ACM8EGE6	2	48	CCHC-type domain-containing protein	
+LOC120837135	ixodes-scapularis	A0ACM8EGQ2	LOC120837135	A0ACM8EGQ2	0	1	Large ribosomal subunit protein uL22m	
+LOC120837801	ixodes-scapularis	A0ACM8EJA8	LOC120837801	A0ACM8EJA8	2	48	Uncharacterized protein	
+LOC120837919	ixodes-scapularis	A0ACM8EIP8	LOC120837919	A0ACM8EIP8	5	48	Uncharacterized protein	
+LOC120837988	ixodes-scapularis	A0ACM8EIB0	p23	A0ACM8EIB0	5	48		
+LOC120838270	ixodes-scapularis	A0ACM8EIW2	Moe	A0ACM8EIW2	0	1		
+LOC120838406	ixodes-scapularis	A0ACM8ELB9	LOC120838406	A0ACM8ELB9	6	48	Coatomer subunit zeta	
+LOC120838508	ixodes-scapularis	A0ACM8G1V1	Ctr1A	A0ACM8G1V1	4	48		
+LOC120838707	ixodes-scapularis	A0ACM8EJQ9	LOC120838707	A0ACM8EJQ9	6	48	CCHC-type domain-containing protein	
+LOC120838732	ixodes-scapularis	A0ACM8EJS7	LOC120838732	A0ACM8EJS7	4	48	Down syndrome cell adhesion molecule	
+LOC120839082	ixodes-scapularis	A0ACM8EL75	bai	A0ACM8EL75	0	1		
+LOC120839291	ixodes-scapularis	A0ACM8ELU6	LOC120839291	A0ACM8ELU6	0	1	AMP-binding enzyme C-terminal domain-containing protein	
+LOC120839563	ixodes-scapularis	A0ACM8EMN3	LOC120839563	A0ACM8EMN3	6	48	Uncharacterized protein	
+LOC120839686	ixodes-scapularis	A0ACM8FE07	LOC120839686	A0ACM8FE07	2	48	Alpha-latrotoxin	
+LOC120841469	ixodes-scapularis	A0ACM8ERK0	RpS12	A0ACM8ERK0	0	1		
+LOC120841641	ixodes-scapularis	A0ACM8ERQ2	LOC120841641	A0ACM8ERQ2	5	48	CCHC-type domain-containing protein	
+LOC120842245	ixodes-scapularis	A0ACM8ETC1	LOC120842245	A0ACM8ETC1	1	1	EF-hand domain-containing protein	
+LOC120842420	ixodes-scapularis	A0ACM8G3U6	LOC120842420	A0ACM8G3U6	0	1	G1/S-specific cyclin-D3	
+LOC120842904	ixodes-scapularis	A0ACM8EUX0	LOC120842904	A0ACM8EUX0	3	48	Uncharacterized protein	
+LOC120844037	ixodes-scapularis	A0ACM8EXL2	LOC120844037	A0ACM8EXL2	0	1	Uncharacterized protein	
+LOC120844742	ixodes-scapularis	A0ACM8EZ50	LOC120844742	A0ACM8EZ50	0	1	nicotinamide N-methyltransferase	
+LOC120844772	ixodes-scapularis	A0ACM8FK07	ND-39	A0ACM8FK07	0	1		
+LOC120847342	ixodes-scapularis	A0ACM8F4R0	RNaseZ	A0ACM8F4R0	0	1		
+LOC120847387	ixodes-scapularis	A0ACM8FT31	fh	A0ACM8FT31	8	48		
+LOC120849471	ixodes-scapularis	A0ACM8F7Y0	LOC120849471	A0ACM8F7Y0	5	48	Ig-like domain-containing protein	
+LOC120849604	ixodes-scapularis	A0ACM8F867	und	A0ACM8F867	0	1		
 LOC121172610	glycine-max	K7KFC9	LOC121172610	K7KFC9	0	3	Zeta toxin domain-containing protein	
 LOC121172611	glycine-max	A0A0R0LA84	LOC121172611	A0A0R0LA84	0	41	PAP-associated domain-containing protein	
 LOC121172618	glycine-max	A0A0R0JMB1	LOC121172618	A0A0R0JMB1	0	3	Vignain	
@@ -100,6 +126,13 @@ LOC121398019	xenopus-laevis	A0A1L8EVP4	LOC121398019	A0A1L8EVP4	5	5	sterol 26-hyd
 LOC121399049	xenopus-laevis	A0A8J1LZ79	LOC121399049	A0A8J1LZ79	5	5	1,25-dihydroxyvitamin D(3) 24-hydroxylase, mitochondrial-lik	
 LOC121400950	xenopus-laevis	A0A8J1MHM7	LOC121400950	A0A8J1MHM7	2	2	haloacid dehalogenase-like hydrolase domain-containing 5	
 LOC121401362	xenopus-laevis	A0A1L8GW65	LOC121401362	A0A1L8GW65	2	2	Tyrosine--tRNA ligase	
+LOC121832986	ixodes-scapularis	A0ACM8FU44	LOC121832986	A0ACM8FU44	7	48	Uncharacterized protein	
+LOC121834205	ixodes-scapularis	A0ACM8FPG9	LOC121834205	A0ACM8FPG9	0	48	Uncharacterized protein	
+LOC121834503	ixodes-scapularis	A0ACM8FR42	LOC121834503	A0ACM8FR42	6	48	DUF6570 domain-containing protein	
+LOC121834679	ixodes-scapularis	A0ACM8FRL5	LOC121834679	A0ACM8FRL5	0	1	Synaptic plasticity regulator PANTS	
+LOC121836740	ixodes-scapularis	A0ACM8G0A6	LOC121836740	A0ACM8G0A6	0	1	Polycomb protein esc	
+LOC121837043	ixodes-scapularis	A0ACM8G1N7	His2Av	A0ACM8G1N7	0	1		
+LOC121837837	ixodes-scapularis	A0ACM8G6D8	LOC121837837	A0ACM8G6D8	9	48	BACK domain-containing protein	
 LOC122455342	human	A0A1W2PNU3	LOC122455342	A0A1W2PNU3	0	54	Uncharacterized protein	
 LOC122513141	human	A0A2R8Y4M4	LOC122513141	A0A2R8Y4M4	0	2	E3 ubiquitin-protein ligase RNF182	
 LOC124153160	zea-mays	A0A1D6IGU1	LOC124153160	A0A1D6IGU1	0	4	Alpha 14-glycosyltransferase family protein	

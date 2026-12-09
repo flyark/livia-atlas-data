@@ -55,6 +55,7 @@ SF3B2_HUMAN	human	Q13435	SF3B2	Q13435	63	515
 SF3B3	dictyostelium-discoideum	Q54SA7	sf3b3	Q54SA7	11	89	Probable splicing factor 3B subunit 3	
 SF3B3	fly	FBgn0035162	Sf3b3	Q9W0M7	21	214	Splicing factor 3B subunit 3	
 SF3B3	human	Q15393	SF3B3	Q15393	35	921	Splicing factor 3B subunit 3 (Pre-mRNA-splicing factor SF3b 	
+SF3B3	ixodes-scapularis	A0ACM8FB73	Sf3b3	A0ACM8FB73	1	1	Splicing factor 3B subunit 3	
 SF3B3	mus-musculus	Q921M3	Sf3b3	Q921M3	22	226	Splicing factor 3B subunit 3	
 SF3B3	rattus-norvegicus	E9PT66	Sf3b3	E9PT66	14	247	Splicing factor 3B subunit 3	
 SF3B3	zebrafish	Q1LVE8	sf3b3	Q1LVE8	21	259	Splicing factor 3B subunit 3	

@@ -148,6 +148,7 @@ POLR3F	mus-musculus	Q921X6	Polr3f	Q921X6	10	59	DNA-directed RNA polymerase III s
 POLR3F	rattus-norvegicus	D3ZQ56	Polr3f	D3ZQ56	9	45	DNA-directed RNA polymerase III subunit RPC6	
 POLR3G	fly	FBgn0053051	Polr3G	Q86BI8	6	39	DNA-directed RNA polymerase III subunit	
 POLR3G	human	O15318	POLR3G	O15318	13	100	DNA-directed RNA polymerase III subunit RPC7 (RNA polymerase	
+POLR3G	ixodes-scapularis	A0ACM8E0B6	Polr3G	A0ACM8E0B6	0	1	RNA polymerase III subunit G	
 POLR3G	mus-musculus	Q6NXY9	Polr3g	Q6NXY9	6	41	DNA-directed RNA polymerase III subunit RPC7	
 POLR3G	rattus-norvegicus	D4A1K1	Polr3g	D4A1K1	8	47	RNA polymerase III subunit G	
 POLR3G	zebrafish	A0AB32TV05	polr3g	A0AB32TV05	8	38	DNA-directed RNA polymerase III subunit RPC7 isoform X1	

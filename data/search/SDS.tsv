@@ -24,6 +24,7 @@ SDS3	schizosaccharomyces-pombe	Q9UTB6	sds3	Q9UTB6	4	34	Transcriptional regulator
 SDS3	yeast	P40505	SDS3	P40505	7	48	Transcriptional regulatory protein SDS3	
 SDS3	zebrafish	B8JJJ1	suds3	B8JJJ1	12	54	SDS3 homolog, SIN3A corepressor complex component	w
 SDS3_HUMAN	human	Q9H7L9	SUDS3	Q9H7L9	42	343		
+SDSCAM-R4	ixodes-scapularis	A0ACM8EJS7	LOC120838732	A0ACM8EJS7	4	48		
 SDSL	human	Q96GA7	SDSL	Q96GA7	4	81	Serine dehydratase-like (Cancerous serine dehydratase) (cSDH	
 SDSL	mus-musculus	Q8R238	Sdsl	Q8R238	2	4	Serine dehydratase-like	
 SDSL	pan-troglodytes	H2Q6Y2	SDSL	H2Q6Y2	1	1	L-serine ammonia-lyase	

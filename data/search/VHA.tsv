@@ -68,6 +68,7 @@ VHA68-2	fly	FBgn0263598	Vha68-2	Q27331	9	346	V-type proton ATPase catalytic subu
 VHA68-2_130	fly	FBgn0263598	Vha68-2	Q27331	9	346		
 VHA68-3	fly	FBgn0032464	Vha68-3	Q9VK47	5	55	H(+)-transporting two-sector ATPase (EC 7.1.2.2)	
 VHAAC39-1	fly	FBgn0285910	VhaAC39-1	Q9W4P5	17	111	V-type proton ATPase subunit d 1 (V-ATPase subunit d 1) (V-A	
+VHAAC39-1	ixodes-scapularis	A0ACM8DZS7	VhaAC39-1	A0ACM8DZS7	0	1	V-type proton ATPase subunit	
 VHAAC39-2	fly	FBgn0039058	VhaAC39-2	Q9VCQ3	14	78	Probable V-type proton ATPase subunit d 2 (V-ATPase subunit 	
 VHAAC45	fly	FBgn0262515	VhaAC45	Q7JR49	267	2438	V-type proton ATPase subunit S1 (Vacuolar H(+) ATPase AC45 a	
 VHAAC45RP	fly	FBgn0051030	VhaAC45RP	Q0KHY8	4	45	Uncharacterized protein, isoform B	
@@ -78,3 +79,4 @@ VHAM9.7-D	fly	FBgn0038458	VhaM9.7-d	Q9VEQ6	13	72	V-type proton ATPase subunit
 VHAPPA1-1	fly	FBgn0028662	VhaPPA1-1	Q9VFE3	11	89	V-type proton ATPase 16 kDa proteolipid subunit c (Vacuolar 	
 VHAPPA1-2	fly	FBgn0262514	VhaPPA1-2	Q9VFE5	18	85	V-type proton ATPase 16 kDa proteolipid subunit c (Vacuolar 	
 VHASFD	fly	FBgn0027779	VhaSFD	Q9V3J1	7	98	Vacuolar H[+]-ATPase SFD subunit	
+VHASFD	ixodes-scapularis	A0ACM8DNY5	VhaSFD	A0ACM8DNY5	0	1	V-type proton ATPase subunit H	

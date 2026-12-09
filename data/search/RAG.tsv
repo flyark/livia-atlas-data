@@ -17,6 +17,7 @@ RAGA	dictyostelium-discoideum	Q54IK1	ragA	Q54IK1	5	48	Ras-related GTP-binding pr
 RAGA	human	Q7L523	RRAGA	Q7L523	23	137	Ras-related GTP-binding protein A (Rag A) (RagA) (EC 3.6.5.-	w
 RAGA-1	worm	Q22743	raga-1	Q22743	5	52	GTP-binding protein	
 RAGA-B	fly	FBgn0037647	RagA-B	Q9VHJ4	16	89	GH04846p (Ras-related GTP binding A/B)	
+RAGA-B	ixodes-scapularis	A0ACM8DK00	RagA-B	A0ACM8DK00	0	1	Ras-related GTP binding A/B	
 RAGB	human	Q5VZM2	RRAGB	Q5VZM2	16	108	Ras-related GTP-binding protein B (Rag B) (RagB) (EC 3.6.5.-	w
 RAGC	dictyostelium-discoideum	Q54PK6	ragC	Q54PK6	8	35	Ras-related GTP-binding protein	
 RAGC	human	Q9HB90	RRAGC	Q9HB90	20	128	Ras-related GTP-binding protein C (Rag C) (RagC) (EC 3.6.5.-	w

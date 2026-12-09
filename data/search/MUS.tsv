@@ -2,6 +2,7 @@ MUS-101	worm	Q20129	mus-101	Q20129	4	57	BRCT domain-containing protein
 MUS-81	worm	P91153	mus-81	P91153	5	86	Crossover junction endonuclease MUS81	
 MUS1	zea-mays	Q9XGC9	MUS1	Q9XGC9	3	52	DNA mismatch repair protein MSH2	
 MUS101	fly	FBgn0002878	mus101	Q9VY97	5	58	Mutagen-sensitive 101	
+MUS101	ixodes-scapularis	A0ACM8DUT1	mus101	A0ACM8DUT1	0	1	BRCT domain-containing protein	
 MUS101_1024	fly	FBgn0002878	mus101	Q9VY97	5	58		
 MUS101_497	fly	FBgn0002878	mus101	Q9VY97	5	58		
 MUS101_510	fly	FBgn0002878	mus101	Q9VY97	5	58		

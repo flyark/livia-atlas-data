@@ -994,6 +994,7 @@ ATP8A2	human	Q9NTI2	ATP8A2	Q9NTI2	7	72	Phospholipid-transporting ATPase IB (EC 7
 ATP8A2	mus-musculus	P98200	Atp8a2	P98200	3	12	Phospholipid-transporting ATPase IB	
 ATP8A2	rattus-norvegicus	D4A3X6	Atp8a2	D4A3X6	3	15	Phospholipid-transporting ATPase	
 ATP8B	fly	FBgn0037989	ATP8B	Q9VGD4	0	8	Phospholipid-transporting ATPase (EC 7.6.2.1)	
+ATP8B	ixodes-scapularis	A0ACM8DTV5	ATP8B	A0ACM8DTV5	1	48	Phospholipid-transporting ATPase	
 ATP8B1	human	O43520	ATP8B1	O43520	6	89	Phospholipid-transporting ATPase IC (EC 7.6.2.1) (ATPase cla	
 ATP8B1	mus-musculus	Q148W0	Atp8b1	Q148W0	4	11	Phospholipid-transporting ATPase IC	
 ATP8B1	rattus-norvegicus	D4AA47	Atp8b1	D4AA47	3	16	Phospholipid-transporting ATPase IC	

@@ -199,6 +199,7 @@ RAB1	fly	FBgn0285937	Rab1	O18332	24	158	FI01544p (Rab1)	w
 RAB1	fly	FBgn0285937	Rab1	O18332	24	158	FI01544p (Rab1)	w
 RAB1	human	P62820	RAB1A	P62820	86	608		
 RAB1	human	Q8N2Y8	RUSC2	Q8N2Y8	38	251	AP-4 complex accessory subunit RUSC2 (Interacting protein of	w
+RAB1	ixodes-scapularis	A0ACM8E2Y5	Rab1	A0ACM8E2Y5	0	1	RAS oncogene family member Rab1	
 RAB10	fly	FBgn0015789	Rab10	O15971	11	33	Ras-related protein Rab-10	
 RAB10	human	P61026	RAB10	P61026	69	403	Ras-related protein Rab-10 (EC 3.6.5.2)	
 RAB10	mus-musculus	P61027	Rab10	P61027	14	55	Ras-related protein Rab-10	
@@ -347,6 +348,7 @@ RAB2	human	Q8N9W8	GARIN2	Q8N9W8	1	16	Golgi-associated RAB2 interactor protein 2	
 RAB2	human	Q8NEG0	GARIN6	Q8NEG0	8	33	Golgi-associated RAB2 interactor protein 6	w
 RAB2	human	Q8TC56	GARIN3	Q8TC56	3	9	Golgi-associated RAB2 interactor protein 3	w
 RAB2	human	Q96KD3	GARIN1B	Q96KD3	2	29	Golgi-associated RAB2 interactor protein 1B (Testis developm	w
+RAB2	ixodes-scapularis	A0ACM8DLK2	Rab2	A0ACM8DLK2	0	1	RAS oncogene family member Rab2	
 RAB20	human	Q9NX57	RAB20	Q9NX57	24	102	Ras-related protein Rab-20 (EC 3.6.5.2)	
 RAB20	mus-musculus	P35295	Rab20	P35295	9	17	Ras-related protein Rab-20	
 RAB20	rattus-norvegicus	D4AAE6	Rab20	D4AAE6	11	20	Ras-related protein Rab-20	

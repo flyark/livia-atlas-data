@@ -6,6 +6,7 @@ REF-2	worm	Q7JNM3	ref-2	Q7JNM3	0	29	Zinc finger transcription factor ref-2	w
 REF-LIKE	human	Q9BY77	POLDIP3	Q9BY77	112	435	Polymerase delta-interacting protein 3 (46 kDa DNA polymeras	w
 REF1	fly	FBgn0010774	Ref1	Q9V3E7	15	102	LD24793p (RNA and export factor binding protein 1)	
 REF1	human	P27695	APEX1	P27695	97	1702		
+REF1	ixodes-scapularis	A0ACM8DY76	Ref1	A0ACM8DY76	0	1	RRM domain-containing protein	
 REF1_111_181	fly	FBgn0010774	Ref1	Q9V3E7	15	102		
 REF1_1_266	fly	FBgn0010774	Ref1	Q9V3E7	15	102		
 REF1_88_185	fly	FBgn0010774	Ref1	Q9V3E7	15	102		

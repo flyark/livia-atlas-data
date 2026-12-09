@@ -81,6 +81,7 @@ EEF1G	mus-musculus	Q9D8N0	Eef1g	Q9D8N0	11	87	Elongation factor 1-gamma
 EEF1G	rattus-norvegicus	Q68FR6	Eef1g	Q68FR6	16	72	Elongation factor 1-gamma	
 EEF1G	zebrafish	Q6PE25	eef1g	Q6PE25	18	111	Elongation factor 1-gamma	
 EEF1GAMMA	fly	FBgn0029176	eEF1gamma	Q9NJH0	48	140	Elongation factor 1-gamma (EF-1-gamma) (eEF-1B gamma)	
+EEF1GAMMA	ixodes-scapularis	A0ACM8EA30	eEF1gamma	A0ACM8EA30	0	1	Elongation factor 1-gamma	
 EEF2	fly	FBgn0000559	eEF2	P13060	18	367	Eukaryotic translation elongation factor 2 (EC 3.6.5.-) (Elo	
 EEF2	human	P13639	EEF2	P13639	23	835	Elongation factor 2 (EF-2) (EC 3.6.5.-)	
 EEF2	mus-musculus	P58252	Eef2	P58252	11	365	Elongation factor 2	

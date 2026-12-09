@@ -60,6 +60,7 @@ LACC1_HUMAN	human	Q8IV20	LACC1	Q8IV20	13	139
 LACD	staphylococcus-aureus-93061	P0A011	lacD	P0A011	0	2	Tagatose 1,6-diphosphate aldolase	
 LACD	streptococcus-pneumoniae	Q8DPP2	lacD	Q8DPP2	0	4	Tagatose 1,6-diphosphate aldolase	
 LACE	fly	FBgn0002524	lace	Q9V3F2	12	94	serine C-palmitoyltransferase (EC 2.3.1.50)	
+LACE	ixodes-scapularis	A0ACM8DKR6	lace	A0ACM8DKR6	0	1	serine C-palmitoyltransferase	
 LACE	streptococcus-pneumoniae	Q8DPP5	lacE	Q8DPP5	1	7	PTS system lactose-specific EIICB component	
 LACE1	human	Q8WV93	AFG1L	Q8WV93	6	55		
 LACE1B	zebrafish	Q5TYS0	lace1b	Q5TYS0	0	3	Lactation elevated protein 1 homolog B	

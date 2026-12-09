@@ -52,6 +52,7 @@ SPOCD1	human	Q6ZMY3	SPOCD1	Q6ZMY3	13	68	SPOC domain-containing protein 1
 SPOCD1	mus-musculus	B1ASB6	Spocd1	B1ASB6	5	16	SPOC domain-containing protein 1	
 SPOCK	fly	FBgn0052451	SPoCk	M9PG15	0	39	P-type Ca(2+) transporter (EC 7.2.2.10)	
 SPOCK	human	Q08629	SPOCK1	Q08629	11	104		
+SPOCK	ixodes-scapularis	A0ACM8E881	SPoCk	A0ACM8E881	0	48	Calcium-transporting ATPase	
 SPOCK1	human	Q08629	SPOCK1	Q08629	11	104	Testican-1 (Protein SPOCK)	
 SPOCK1	mus-musculus	Q62288	Spock1	Q62288	0	7	Testican-1	
 SPOCK1	rattus-norvegicus	F1M6V6	Spock1	F1M6V6	1	9	Testican-1	

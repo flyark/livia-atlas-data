@@ -437,6 +437,7 @@ RETINYL-ESTER	human	Q6E213	AWAT2	Q6E213	0	29	Acyl-CoA wax alcohol acyltransferas
 RETL1	human	P56159	GFRA1	P56159	24	187		
 RETL2	human	O00451	GFRA2	O00451	14	109		
 RETM	fly	FBgn0031814	retm	M9PB50	0	10	Real-time, isoform B	
+RETM	ixodes-scapularis	A0ACM8EN90	retm	A0ACM8EN90	0	1	real-time	
 RETN	fly	FBgn0004795	retn	Q24573	104	414	Protein dead ringer (Protein retained)	
 RETN	human	Q9HD89	RETN	Q9HD89	12	212	Resistin (Adipose tissue-specific secretory factor) (ADSF) (	
 RETN	mus-musculus	Q99P87	Retn	Q99P87	0	25	Resistin	

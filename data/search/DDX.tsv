@@ -12,6 +12,7 @@ DDX1	dictyostelium-discoideum	Q55CP6	ddx1	Q55CP6	2	12	Probable ATP-dependent RNA
 DDX1	fly	FBgn0015075	Ddx1	Q9VNV3	4	38	ATP-dependent RNA helicase Ddx1 (DEAD box protein 1) (EC 3.6	w
 DDX1	fly	FBgn0015075	Ddx1	Q9VNV3	4	38	ATP-dependent RNA helicase Ddx1 (DEAD box protein 1) (EC 3.6	w
 DDX1	human	Q92499	DDX1	Q92499	15	468	ATP-dependent RNA helicase DDX1 (EC 3.6.4.13) (DEAD box prot	
+DDX1	ixodes-scapularis	A0ACM8DNC5	Ddx1	A0ACM8DNC5	0	1	ATP-dependent RNA helicase	
 DDX1	mus-musculus	Q91VR5	Ddx1	Q91VR5	5	77	ATP-dependent RNA helicase DDX1	
 DDX1	rattus-norvegicus	Q641Y8	Ddx1	Q641Y8	6	73	ATP-dependent RNA helicase DDX1	
 DDX1	worm	Q9N341	CELE_Y55F3BR.1	Q9N341	3	25	ATP-dependent RNA helicase DDX1	w

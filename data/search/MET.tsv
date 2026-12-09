@@ -1536,6 +1536,7 @@ METRN_HUMAN	human	Q9UJH8	METRN	Q9UJH8	22	104
 METRO	fly	FBgn0050021	metro	A1Z8G0	7	27	Menage a trois, isoform A	
 METRS	fly	FBgn0034401	MetRS	A1ZBE9	7	58	Methionine--tRNA ligase, cytoplasmic (EC 6.1.1.10) (Methiony	
 METRS	human	P56192	MARS1	P56192	18	379	Methionine--tRNA ligase, cytoplasmic (EC 6.1.1.10) (Methiony	w
+METRS	ixodes-scapularis	A0ACM8E9I9	MetRS	A0ACM8E9I9	0	1	Methionine--tRNA ligase, cytoplasmic	
 METRS-M	fly	FBgn0027083	MetRS-m	Q9VFL5	5	47	Methionine--tRNA ligase, mitochondrial (EC 6.1.1.10) (Mitoch	
 METS	dictyostelium-discoideum	Q54X95	metS	Q54X95	0	43	Probable methionine--tRNA ligase, cytoplasmic	
 METS	human	P41162	ETV3	P41162	20	166		

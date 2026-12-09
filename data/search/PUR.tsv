@@ -1,6 +1,7 @@
 PUR-1	human	P56270	MAZ	P56270	5	110	Myc-associated zinc finger protein (MAZI) (Pur-1) (Purine-bi	w
 PUR-ALPHA	fly	FBgn0022361	Pur-alpha	Q9V4D9	0	45	Purine-rich binding protein-alpha, isoform B (Purine-rich bi	
 PUR-ALPHA	human	Q00577	PURA	Q00577	28	543	Transcriptional activator protein Pur-alpha (Purine-rich sin	w
+PUR-ALPHA	ixodes-scapularis	A0ACM8DT91	Pur-alpha	A0ACM8DT91	0	1	Purine-rich binding protein-alpha	
 PUR-ALPHA	schistosoma-mansoni	Q9NGC4	PUR-alpha	Q9NGC4	1	25	PUR-alpha-like protein	
 PUR-ALPHA	zebrafish	Q6JIZ2	puraa	Q6JIZ2	0	13	Pur-alpha	w
 PUR-BETA	human	Q96QR8	PURB	Q96QR8	12	467	Transcriptional regulator protein Pur-beta (Purine-rich elem	w

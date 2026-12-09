@@ -70,6 +70,7 @@ PITS	fly	FBgn0030400	Pits	B7Z143	15	104	Protein interacting with Ttk69 and Sin3A
 PITS-PC	fly	FBgn0030400	Pits	B7Z143	15	104		
 PITSLRE	fly	FBgn0016696	Pitslre	Q9VPC0	167	1112	Serine/threonine-protein kinase PITSLRE (EC 2.7.11.22) (Cell	w
 PITSLRE	fly	FBgn0016696	Pitslre	Q9VPC0	167	1112	Serine/threonine-protein kinase PITSLRE (EC 2.7.11.22) (Cell	w
+PITSLRE	ixodes-scapularis	A0ACM8E735	Pitslre	A0ACM8E735	0	1	cyclin-dependent kinase	
 PITSLREA	human	P21127	CDK11B	P21127	196	1402		
 PITSLREB	human	Q9UQ88	CDK11A	Q9UQ88	199	1419		
 PITSLRE_447	fly	FBgn0016696	Pitslre	Q9VPC0	167	1112		

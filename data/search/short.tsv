@@ -2862,6 +2862,7 @@ FD	plasmodium-falciparum-36329	Q8IED5	FD	Q8IED5	3	11	Ferredoxin, apicoplast
 FH	arabidopsis-thaliana	Q9ZR07	FH	Q9ZR07	21	116	Frataxin, mitochondrial	
 FH	fly	FBgn0030092	fh	Q9W385	27	129	Frataxin homolog, mitochondrial (Dfh) (EC 1.16.3.1)	
 FH	human	P07954	FH	P07954	5	243	Fumarate hydratase, mitochondrial (Fumarase) (HsFH) (EC 4.2.	
+FH	ixodes-scapularis	A0ACM8FT31	fh	A0ACM8FT31	8	48	ferroxidase	
 FH	leishmania-infantum	A2CIN0	fh	A2CIN0	1	2	fumarate hydratase	
 FH	mus-musculus	P97807	Fh	P97807	0	70	Fumarate hydratase, mitochondrial	
 FH	rattus-norvegicus	P14408	Fh	P14408	1	37	Fumarate hydratase, mitochondrial	
@@ -5594,6 +5595,7 @@ L5	virus	Q8UY68	L5	Q8UY68	1	22	Q8UY68_9ADEN
 L5	virus	Q96689	L5	Q96689	1	30	Fiber protein	
 L6	virus	Q2Y0F4	L6	Q2Y0F4	0	46	Q2Y0F4_ADE03	
 LA	fly	FBgn0011638	La	P40796	7	51	La protein homolog (La autoantigen homolog) (La ribonucleopr	
+LA	ixodes-scapularis	A0ACM8FP40	La	A0ACM8FP40	0	1	La autoantigen-like	
 LC	zea-mays	P13526	LC	P13526	6	12	Anthocyanin regulatory Lc protein	
 LD	arabidopsis-thaliana	Q38796	LD	Q38796	4	26	Homeobox protein LUMINIDEPENDENS	
 LD	human	Q68DA7	FMN1	Q68DA7	14	95		
@@ -6585,6 +6587,7 @@ RH	leishmania-infantum	E9AHT4	RH	E9AHT4	0	15	ATP-dependent RNA helicase
 RI	oryza-sativa-subsp-japonica	Q60EM7	RI	Q60EM7	2	2	Os05g0455200 protein	
 RK	fly	FBgn0003255	rk	Q7KTA0	4	30	Rickets	
 RL	fly	FBgn0003256	rl	P40417	289	1260	Mitogen-activated protein kinase ERK-A (EC 2.7.11.24) (Extra	
+RL	ixodes-scapularis	A0ACM8E7Z1	rl	A0ACM8E7Z1	0	1	Mitogen-activated protein kinase	
 RN	fly	FBgn0267337	rn	A0A0B4KGD3	80	352	Rotund, isoform G	
 RO	fly	FBgn0003267	ro	P10181	99	394	Homeobox protein rough	
 RT	fly	FBgn0003292	rt	Q9VTK2	2	15	Protein O-mannosyltransferase 1 (EC 2.4.1.109) (Dolichyl-pho	

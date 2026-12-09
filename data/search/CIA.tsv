@@ -16,6 +16,7 @@ CIA2B_HUMAN	human	Q9Y3D0	CIAO2B	Q9Y3D0	27	245
 CIA30	cladophialophora-carrionii	A0A1C1CJG0	cia30	A0A1C1CJG0	2	26	Complex I intermediate-associated protein 30, mitochondrial	
 CIA30	fly	FBgn0039689	NdufAF1	Q9VAI1	7	41		
 CIA30	human	Q9Y375	NDUFAF1	Q9Y375	23	217		
+CIA30	ixodes-scapularis	A0ACM8DH10	CIA30	A0ACM8DH10	1	1	NADH:ubiquinone oxidoreductase intermediate-associated prote	
 CIA30	worm	G5ED19	CELE_Y62H9A.14	G5ED19	0	8	CIA30 domain-containing protein	w
 CIA30_CAEEL	worm	Q18726	nuaf-1	Q18726	3	22		
 CIA30_DROME	fly	FBgn0039689	NdufAF1	Q9VAI1	7	41		

@@ -120,6 +120,7 @@ VPS25	dictyostelium-discoideum	Q55GD9	vps25	Q55GD9	3	21	Vacuolar protein-sorting
 VPS25	fly	FBgn0022027	Vps25	Q7JXV9	13	45	Vacuolar protein-sorting-associated protein 25 (ESCRT-II com	w
 VPS25	fly	FBgn0022027	Vps25	Q7JXV9	13	45	Vacuolar protein-sorting-associated protein 25 (ESCRT-II com	w
 VPS25	human	Q9BRG1	VPS25	Q9BRG1	25	177	Vacuolar protein-sorting-associated protein 25 (hVps25) (Der	
+VPS25	ixodes-scapularis	A0ACM8DGH9	Vps25	A0ACM8DGH9	0	1	Vacuolar protein-sorting-associated protein 25	
 VPS25	mus-musculus	Q9CQ80	Vps25	Q9CQ80	4	33	Vacuolar protein-sorting-associated protein 25	
 VPS25	rattus-norvegicus	P0C0A1	Vps25	P0C0A1	3	29	Vacuolar protein-sorting-associated protein 25	
 VPS25	schizosaccharomyces-pombe	O74967	vps25	O74967	7	16	Vacuolar protein-sorting-associated protein 25	
@@ -281,6 +282,7 @@ VPS4	cladophialophora-carrionii	A0A1C1CWQ0	VPS4	A0A1C1CWQ0	5	12	vesicle-fusing A
 VPS4	dictyostelium-discoideum	Q54PT2	vps4	Q54PT2	6	13	Vacuolar protein sorting-associated protein 4	
 VPS4	fly	FBgn0283469	Vps4	Q9Y162	20	212	BcDNA.GH02678 (Vacuolar protein sorting 4, isoform A (EC 3.6	
 VPS4	human	Q9UN37	VPS4A	Q9UN37	14	140		
+VPS4	ixodes-scapularis	A0ACM8DIW8	Vps4	A0ACM8DIW8	0	1	vesicle-fusing ATPase	
 VPS4	leishmania-infantum	A4I4W4	VPS4	A4I4W4	5	11	MIT domain-containing protein 1	
 VPS4	schizosaccharomyces-pombe	Q09803	vps4	Q09803	7	14	Suppressor protein of bem1/bed5 double mutants	
 VPS4	yeast	P52917	VPS4	P52917	11	33	Vacuolar protein sorting-associated protein 4	

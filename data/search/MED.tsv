@@ -259,6 +259,7 @@ MED31	arabidopsis-thaliana	Q8VYB1	MED31	Q8VYB1	19	243	Mediator of RNA polymerase
 MED31	dictyostelium-discoideum	Q54NI7	med31	Q54NI7	10	84	Putative mediator of RNA polymerase II transcription subunit	
 MED31	fly	FBgn0037262	MED31	Q8IH24	58	514	Mediator of RNA polymerase II transcription subunit 31 (Medi	
 MED31	human	Q9Y3C7	MED31	Q9Y3C7	51	728	Mediator of RNA polymerase II transcription subunit 31 (Medi	
+MED31	ixodes-scapularis	A0ACM8DI88	MED31	A0ACM8DI88	0	1	Mediator of RNA polymerase II transcription subunit 31	
 MED31	mus-musculus	Q9CXU1	Med31	Q9CXU1	9	149	Mediator of RNA polymerase II transcription subunit 31	
 MED31	rattus-norvegicus	D4A7J4	Med31	D4A7J4	13	161	Mediator of RNA polymerase II transcription subunit 31	
 MED31	schizosaccharomyces-pombe	Q9USH1	med31	Q9USH1	6	61	Mediator of RNA polymerase II transcription subunit 31	
@@ -304,6 +305,7 @@ MED6	dictyostelium-discoideum	Q54PN3	med6	Q54PN3	5	78	Putative mediator of RNA p
 MED6	dracunculus-medinensis	A0A0N4U198	MED6	A0A0N4U198	11	144	Mediator of RNA polymerase II transcription subunit 6	
 MED6	fly	FBgn0024330	MED6	Q8MSX2	67	516	Mediator of RNA polymerase II transcription subunit 6 (Media	
 MED6	human	O75586	MED6	O75586	69	771	Mediator of RNA polymerase II transcription subunit 6 (Activ	
+MED6	ixodes-scapularis	A0ACM8DYN4	MED6	A0ACM8DYN4	0	1	Mediator of RNA polymerase II transcription subunit 6	
 MED6	madurella-mycetomatis	A0A175VQY3	MED6	A0A175VQY3	12	152	Mediator of RNA polymerase II transcription subunit 6	
 MED6	mus-musculus	Q921D4	Med6	Q921D4	9	133	Mediator of RNA polymerase II transcription subunit 6	
 MED6	onchocerca-volvulus	A0A8R1Y250	MED6	A0A8R1Y250	10	95	Mediator of RNA polymerase II transcription subunit 6	

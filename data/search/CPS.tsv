@@ -36,6 +36,7 @@ CPSF-3	worm	Q95PY8	cpsf-3	Q95PY8	7	56	Cleavage and polyadenylation specificity f
 CPSF-4	worm	Q7YTG9	cpsf-4	Q7YTG9	5	66	Cleavage and polyadenylation specificity factor subunit 4	
 CPSF-LIKE	human	Q8IXZ2	ZC3H3	Q8IXZ2	41	337	Zinc finger CCCH domain-containing protein 3 (Smad-interacti	w
 CPSF1	human	Q10570	CPSF1	Q10570	25	509	Cleavage and polyadenylation specificity factor subunit 1 (C	
+CPSF1	ixodes-scapularis	A0ACM8G090	CPSF1	A0ACM8G090	0	1	Cleavage and polyadenylation specificity factor subunit 1	
 CPSF1	mus-musculus	Q9EPU4	Cpsf1	Q9EPU4	11	89	Cleavage and polyadenylation specificity factor subunit 1	
 CPSF1	rattus-norvegicus	A0A0G2JYV2	Cpsf1	A0A0G2JYV2	10	90	Cleavage and polyadenylation specificity factor subunit 1	
 CPSF1	zebrafish	A0A0R4IC37	cpsf1	A0A0R4IC37	5	97	Cleavage and polyadenylation specificity factor subunit 1	
@@ -74,6 +75,7 @@ CPSF4_HUMAN	human	O95639	CPSF4	O95639	20	216
 CPSF5	cladophialophora-carrionii	A0A1C1C7E6	cpsf5	A0A1C1C7E6	0	18	Cleavage and polyadenylation specificity factor subunit 5	
 CPSF5	fly	FBgn0288470	Cpsf5	Q9VSY2	5	50	Cleavage and polyadenylation specific factor 5	
 CPSF5	human	O43809	NUDT21	O43809	30	356		
+CPSF5	ixodes-scapularis	A0ACM8DQT8	Cpsf5	A0ACM8DQT8	0	1	Cleavage and polyadenylation specificity factor subunit 5	
 CPSF5_51_229	fly	FBgn0288470	Cpsf5	Q9VSY2	5	50		
 CPSF5_HUMAN	human	O43809	NUDT21	O43809	30	356		
 CPSF6	fly	FBgn0035872	Cpsf6	Q9VSH4	23	128	Cleavage and polyadenylation specificity factor subunit 6	

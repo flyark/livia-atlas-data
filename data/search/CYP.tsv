@@ -382,6 +382,7 @@ CYP318A1	fly	FBgn0030369	Cyp318a1	Q9VYQ5	1	5	Probable cytochrome P450 318a1 (EC 
 CYP32	glycine-max	I1LGV6	CYP32	I1LGV6	65	424	Peptidyl-prolyl cis-trans isomerase CYP32	
 CYP33	fly	FBgn0028382	cyp33	Q9V3G3	16	106	Peptidyl-prolyl cis-trans isomerase E (PPIase E) (EC 5.2.1.8	
 CYP33	human	Q9UNP9	PPIE	Q9UNP9	33	290		
+CYP33	ixodes-scapularis	A0ACM8ED99	cyp33	A0ACM8ED99	0	1	Peptidyl-prolyl cis-trans isomerase E	
 CYP34	glycine-max	A0A0R0HSJ5	CYP34	A0A0R0HSJ5	25	414	Peptidyl-prolyl cis-trans isomerase	
 CYP35	glycine-max	I1LTT0	CYP35	I1LTT0	4	111	peptidylprolyl isomerase	
 CYP36	glycine-max	I1JNY3	CYP36	I1JNY3	47	417	peptidylprolyl isomerase	

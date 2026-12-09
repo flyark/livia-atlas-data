@@ -303,6 +303,7 @@ MRPL16	cladophialophora-carrionii	A0A1C1CHM6	mrpl16	A0A1C1CHM6	14	242	54S riboso
 MRPL16	dictyostelium-discoideum	O21032	mrpl16	O21032	15	193	Large ribosomal subunit protein uL16m	
 MRPL16	fly	FBgn0023519	mRpL16	Q9W547	41	315	Large ribosomal subunit protein uL16m (39S ribosomal protein	
 MRPL16	human	Q9NX20	MRPL16	Q9NX20	37	529	Large ribosomal subunit protein uL16m (39S ribosomal protein	
+MRPL16	ixodes-scapularis	A0ACM8DI18	mRpL16	A0ACM8DI18	6	48	Large ribosomal subunit protein uL16m	
 MRPL16	mus-musculus	Q99N93	Mrpl16	Q99N93	20	352	Large ribosomal subunit protein uL16m	
 MRPL16	pan-troglodytes	H2Q3R6	MRPL16	H2Q3R6	6	6	39S ribosomal protein L16, mitochondrial	
 MRPL16	rattus-norvegicus	Q5M818	Mrpl16	Q5M818	31	568	Large ribosomal subunit protein uL16m	
@@ -904,6 +905,7 @@ MRPS4	human	Q9NV31	IMP3	Q9NV31	69	751
 MRPS5	cladophialophora-carrionii	A0A1C1C8N8	MRPS5	A0A1C1C8N8	20	351	Small ribosomal subunit protein uS5m	
 MRPS5	fly	FBgn0287187	mRpS5	Q8SYP9	45	389	Small ribosomal subunit protein uS5m (28S ribosomal protein 	
 MRPS5	human	P82675	MRPS5	P82675	43	785	Small ribosomal subunit protein uS5m (28S ribosomal protein 	
+MRPS5	ixodes-scapularis	A0ACM8DUZ3	mRpS5	A0ACM8DUZ3	0	1	Small ribosomal subunit protein uS5m	
 MRPS5	mus-musculus	Q99N87	Mrps5	Q99N87	28	484	Small ribosomal subunit protein uS5m	
 MRPS5	pan-troglodytes	K7BHW9	MRPS5	K7BHW9	6	6	Mitochondrial ribosomal protein S5	
 MRPS5	rattus-norvegicus	D3ZYT2	Mrps5	D3ZYT2	23	474	Small ribosomal subunit protein uS5m	

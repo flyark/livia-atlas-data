@@ -11,6 +11,7 @@ L(2)37BB	fly	FBgn0002021	l(2)37Bb	Q9VJ10	2	12	FAD-dependent oxidoreductase domai
 L(2)37CB	fly	FBgn0086444	l(2)37Cb	Q9VIZ3	13	114	RNA helicase (EC 3.6.4.13)	
 L(2)37CC	fly	FBgn0002031	Phb1	P24156	7	162		
 L(2)37CD	fly	FBgn0086445	l(2)37Cd	Q9VIZ2	56	390	Lethal (2) 37Cd	
+L(2)37CD	ixodes-scapularis	A0ACM8EG24	l(2)37Cd	A0ACM8EG24	0	1	general transcription factor IIIC subunit l(2)37Cd	
 L(2)37CG	fly	FBgn0086447	Polr1D	M9PBD6	16	65		
 L(2)41AB	fly	FBgn0262123	l(2)41Ab	A0A0B7P7M6	4	8	Lethal (2) 41Ab, isoform A	
 L(2)DTL	fly	FBgn0013548	l(2)dtl	Q24371	9	49	Protein lethal(2)denticleless (Protein DTL83)	
@@ -21,6 +22,7 @@ L(2)K01209	fly	FBgn0022029	l(2)k01209	Q8MQK4	7	92	Uridine kinase (EC 2.7.1.48)
 L(2)K05819	fly	FBgn0022153	l(2)k05819	Q9VQZ1	0	3	Lethal (2) k05819, isoform A (RE54461p)	
 L(2)K05911	fly	FBgn0284244	l(2)k05911	Q9VK10	85	270	Lethal (2) k05911 (EC 3.4.21.-)	
 L(2)K09022	fly	FBgn0086451	Heatr1	Q9VM75	2	35		
+L(2)K09022	ixodes-scapularis	A0ACM8E666	l(2)k09022	A0ACM8E666	0	1	HEAT repeat-containing protein 1	
 L(2)K09848	fly	FBgn0284246	l(2)k09848	Q7K4B2	20	109	LD47540p (Lethal (2) k09848, isoform A) (Lethal (2) k09848, 	
 L(2)K09913	fly	FBgn0021979	l(2)k09913	Q7K274	2	5	LD15586p (Lethal (2) k09913, isoform A) (Lethal (2) k09913, 	
 L(2)K10201	fly	FBgn0016970	l(2)k10201	Q9V574	1	9	Protein lethal(2)k10201 (Wunen region B protein)	

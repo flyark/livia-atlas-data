@@ -1,8 +1,10 @@
 PIG-	human	Q5H8A4	PIGG	Q5H8A4	16	88	GPI ethanolamine phosphate transferase 2, catalytic subunit 	w
 PIG-1	worm	U4PR86	pig-1	U4PR86	9	64	Maternal embryonic leucine zipper kinase (MELK) (EC 2.7.11.1	
 PIG-A	fly	FBgn0034270	PIG-A	Q7JUM3	5	20	phosphatidylinositol N-acetylglucosaminyltransferase (EC 2.4	
+PIG-A	ixodes-scapularis	A0ACM8DY94	PIG-A	A0ACM8DY94	0	48	phosphatidylinositol N-acetylglucosaminyltransferase	
 PIG-B	fly	FBgn0035464	PIG-B	Q9VZM5	5	31	GPI mannosyltransferase 3 (EC 2.4.1.-) (GPI mannosyltransfer	
 PIG-B	human	Q92521	PIGB	Q92521	2	54	GPI alpha-1,2-mannosyltransferase 3 (EC 2.4.1.-) (GPI mannos	w
+PIG-B	ixodes-scapularis	A0ACM8DT79	PIG-B	A0ACM8DT79	7	48	Mannosyltransferase	
 PIG-C	fly	FBgn0035435	PIG-C	Q9VZR1	12	135	Phosphatidylinositol glycan anchor biosynthesis class C	
 PIG-C	human	Q92535	PIGC	Q92535	6	45	Phosphatidylinositol N-acetylglucosaminyltransferase subunit	w
 PIG-F	fly	FBgn0036893	PIG-F	Q9VW21	2	24	Phosphatidylinositol glycan anchor biosynthesis class F	

@@ -76,6 +76,7 @@ RPL10AA	arabidopsis-thaliana	Q8VZB9	RPL10AA	Q8VZB9	27	563	Large ribosomal subuni
 RPL10AA	fly	FBgn0038281	RpL10Aa	Q9VFE0	31	237	Large ribosomal subunit protein uL1	
 RPL10AB	arabidopsis-thaliana	P59230	RPL10AB	P59230	25	564	Large ribosomal subunit protein uL1y	
 RPL10AB	fly	FBgn0036213	RpL10Ab	Q9VTP4	15	260	Large ribosomal subunit protein uL1 (60S ribosomal protein L	
+RPL10AB	ixodes-scapularis	A0ACM8DI22	RpL10Ab	A0ACM8DI22	0	1	Ribosomal protein	
 RPL10AC	arabidopsis-thaliana	P59231	RPL10AC	P59231	30	562	Large ribosomal subunit protein uL1x	
 RPL10B	arabidopsis-thaliana	Q08770	RPL10B	Q08770	19	554	Large ribosomal subunit protein uL16y	
 RPL10C	arabidopsis-thaliana	Q93W22	RPL10C	Q93W22	19	564	Large ribosomal subunit protein uL16x	
@@ -136,6 +137,7 @@ RPL13	zebrafish	Q90Z10	rpl13	Q90Z10	24	422	Large ribosomal subunit protein eL13
 RPL13A	dictyostelium-discoideum	Q553M7	rpl13a	Q553M7	22	290	Large ribosomal subunit protein uL13	
 RPL13A	fly	FBgn0037351	RpL13A	Q9VNE9	46	434	Large ribosomal subunit protein uL13 (60S ribosomal protein 	
 RPL13A	human	P40429	RPL13A	P40429	88	924	Large ribosomal subunit protein uL13 (23 kDa highly basic pr	
+RPL13A	ixodes-scapularis	A0ACM8DM42	RpL13A	A0ACM8DM42	0	1	Large ribosomal subunit protein uL13	
 RPL13A	mus-musculus	P19253	Rpl13a	P19253	30	455	Large ribosomal subunit protein uL13	
 RPL13A	rattus-norvegicus	P35427	Rpl13a	P35427	50	729	Large ribosomal subunit protein uL13	
 RPL13A	yeast	Q12690	RPL13A	Q12690	25	334	Large ribosomal subunit protein eL13A	
@@ -223,6 +225,7 @@ RPL18	candida-albicans-237561	A0A1D8PK43	RPL18	A0A1D8PK43	8	210	Large ribosomal 
 RPL18	dictyostelium-discoideum	Q54VZ4	rpl18	Q54VZ4	21	236	Large ribosomal subunit protein eL18	
 RPL18	fly	FBgn0035753	RpL18	Q9VS34	59	349	Large ribosomal subunit protein eL18 (60S ribosomal protein 	
 RPL18	human	Q07020	RPL18	Q07020	75	912	Large ribosomal subunit protein eL18 (60S ribosomal protein 	
+RPL18	ixodes-scapularis	A0ACM8DGT7	RpL18	A0ACM8DGT7	0	1	Large ribosomal subunit protein eL18	
 RPL18	leishmania-infantum	A4HVI5	RPL18	A4HVI5	18	262	Putative 60S ribosomal protein L18	
 RPL18	methanocaldococcus-jannaschii	P54044	rpl18	P54044	1	82	Large ribosomal subunit protein uL18	
 RPL18	mus-musculus	P35980	Rpl18	P35980	21	423	Large ribosomal subunit protein eL18	
@@ -238,6 +241,7 @@ RPL18A	arabidopsis-thaliana	O22254	RPL18A	O22254	19	567	Large ribosomal subunit 
 RPL18A	dictyostelium-discoideum	Q54MK8	rpl18a	Q54MK8	12	236	Large ribosomal subunit protein eL20	
 RPL18A	fly	FBgn0010409	RpL18A	P41093	50	356	Large ribosomal subunit protein eL20 (60S ribosomal protein 	
 RPL18A	human	Q02543	RPL18A	Q02543	69	820	Large ribosomal subunit protein eL20 (60S ribosomal protein 	
+RPL18A	ixodes-scapularis	A0ACM8EFG4	RpL18A	A0ACM8EFG4	6	48	60S ribosomal protein L18a	
 RPL18A	methanocaldococcus-jannaschii	P54052	rpl18a	P54052	3	81	Large ribosomal subunit protein eL20	
 RPL18A	mus-musculus	P62717	Rpl18a	P62717	16	339	Large ribosomal subunit protein eL20	
 RPL18A	oryza-sativa-subsp-japonica	Q943F3	RPL18A	Q943F3	33	765	Large ribosomal subunit protein eL20	
@@ -258,6 +262,7 @@ RPL18E	methanocaldococcus-jannaschii	P54022	rpl18e	P54022	1	82	Large ribosomal s
 RPL19	dictyostelium-discoideum	P14329	rpl19	P14329	22	232	Large ribosomal subunit protein eL19	
 RPL19	fly	FBgn0285950	RpL19	P36241	87	342	Large ribosomal subunit protein eL19 (60S ribosomal protein 	
 RPL19	human	P84098	RPL19	P84098	92	990	Large ribosomal subunit protein eL19 (60S ribosomal protein 	
+RPL19	ixodes-scapularis	A0ACM8E0R0	RpL19	A0ACM8E0R0	1	1	Ribosomal protein L19	
 RPL19	mus-musculus	P84099	Rpl19	P84099	42	447	Large ribosomal subunit protein eL19	
 RPL19	rattus-norvegicus	P84100	Rpl19	P84100	41	372	Large ribosomal subunit protein eL19	
 RPL19	zea-mays	Q08066	RPL19	Q08066	49	506	Large ribosomal subunit protein eL19	
@@ -346,6 +351,7 @@ RPL23	cladophialophora-carrionii	A0A1C1C724	Rpl23	A0A1C1C724	19	283	60S ribosoma
 RPL23	dictyostelium-discoideum	Q54G86	rpl23	Q54G86	26	249	Large ribosomal subunit protein uL14	
 RPL23	fly	FBgn0010078	RpL23	P48159	79	459	Large ribosomal subunit protein uL14 (60S ribosomal protein 	
 RPL23	human	P62829	RPL23	P62829	123	1330	Large ribosomal subunit protein uL14 (60S ribosomal protein 	
+RPL23	ixodes-scapularis	A0ACM8DMF2	RpL23	A0ACM8DMF2	0	1	Large ribosomal subunit protein uL14	
 RPL23	methanocaldococcus-jannaschii	P54016	rpl23	P54016	6	85	Large ribosomal subunit protein uL23	
 RPL23	mus-musculus	P62830	Rpl23	P62830	51	612	Large ribosomal subunit protein uL14	
 RPL23	onchocerca-volvulus	P52816	RPL23	P52816	13	291	Large ribosomal subunit protein uL14	
@@ -468,6 +474,7 @@ RPL29	candida-albicans-237561	A0A1D8PF57	RPL29	A0A1D8PF57	8	158	Large ribosomal 
 RPL29	dictyostelium-discoideum	Q54TW3	rpl29	Q54TW3	8	207	Large ribosomal subunit protein eL29	
 RPL29	fly	FBgn0016726	RpL29	Q24154	58	242	Large ribosomal subunit protein eL29 (60S ribosomal protein 	
 RPL29	human	P47914	RPL29	P47914	30	585	Large ribosomal subunit protein eL29 (60S ribosomal protein 	
+RPL29	ixodes-scapularis	A0ACM8E1Z2	RpL29	A0ACM8E1Z2	4	48	60S ribosomal protein L29	
 RPL29	methanocaldococcus-jannaschii	P54035	rpl29	P54035	3	83	Large ribosomal subunit protein uL29	
 RPL29	mus-musculus	P47915	Rpl29	P47915	8	260	Large ribosomal subunit protein eL29	
 RPL29	rattus-norvegicus	M0R6U8	Rpl29	M0R6U8	7	179	60S ribosomal protein L29	
@@ -591,6 +598,7 @@ RPL35	cladophialophora-carrionii	A0A1C1CT70	RPL35	A0A1C1CT70	23	276	60S ribosoma
 RPL35	dictyostelium-discoideum	Q54J23	rpl35	Q54J23	17	263	Large ribosomal subunit protein uL29	
 RPL35	fly	FBgn0029785	RpL35	Q9W499	82	374	60S ribosomal protein L35	
 RPL35	human	P42766	RPL35	P42766	58	978	Large ribosomal subunit protein uL29 (60S ribosomal protein 	
+RPL35	ixodes-scapularis	A0ACM8DJI7	RpL35	A0ACM8DJI7	0	1	Large ribosomal subunit protein uL29	
 RPL35	mus-musculus	Q6ZWV7	Rpl35	Q6ZWV7	25	386	Large ribosomal subunit protein uL29	
 RPL35	rattus-norvegicus	P17078	Rpl35	P17078	31	422	Large ribosomal subunit protein uL29	
 RPL35	schizosaccharomyces-pombe	O74904	rpl35	O74904	25	281	Large ribosomal subunit protein uL29	
@@ -777,6 +785,7 @@ RPL5	candida-albicans-237561	Q5AGZ7	RPL5	Q5AGZ7	9	227	Large ribosomal subunit pr
 RPL5	dictyostelium-discoideum	Q54XX3	rpl5	Q54XX3	20	258	Large ribosomal subunit protein uL18	
 RPL5	fly	FBgn0064225	RpL5	Q9W5R8	46	404	Large ribosomal subunit protein uL18 (60S ribosomal protein 	
 RPL5	human	P46777	RPL5	P46777	56	1004	Large ribosomal subunit protein uL18 (60S ribosomal protein 	
+RPL5	ixodes-scapularis	A0ACM8DLI2	RpL5	A0ACM8DLI2	0	1	Large ribosomal subunit protein uL18	
 RPL5	methanocaldococcus-jannaschii	P54040	rpl5	P54040	4	82	Large ribosomal subunit protein uL5	
 RPL5	mus-musculus	P47962	Rpl5	P47962	33	490	Large ribosomal subunit protein uL18	
 RPL5	oryza-sativa-subsp-japonica	Q8HCM6	rpl5	Q8HCM6	8	134	Large ribosomal subunit protein uL5m	
@@ -798,6 +807,7 @@ RPL6	candida-albicans-237561	A0A1D8PCX8	RPL6	A0A1D8PCX8	15	191	Large ribosomal s
 RPL6	dictyostelium-discoideum	Q54D63	rpl6	Q54D63	23	215	Large ribosomal subunit protein eL6	
 RPL6	fly	FBgn0039857	RpL6	Q9V9W3	52	314	Large ribosomal subunit protein eL6 (60S ribosomal protein L	
 RPL6	human	Q02878	RPL6	Q02878	61	792	Large ribosomal subunit protein eL6 (60S ribosomal protein L	
+RPL6	ixodes-scapularis	A0ACM8FC71	RpL6	A0ACM8FC71	0	1	60S ribosomal protein L6	
 RPL6	methanocaldococcus-jannaschii	P54042	rpl6	P54042	0	89	Large ribosomal subunit protein uL6	
 RPL6	mus-musculus	P47911	Rpl6	P47911	35	382	Large ribosomal subunit protein eL6	
 RPL6	rattus-norvegicus	P21533	Rpl6	P21533	32	452	Large ribosomal subunit protein eL6	
@@ -850,6 +860,7 @@ RPL8	cladophialophora-carrionii	A0A1C1CXM0	rpl8	A0A1C1CXM0	13	355	60S ribosomal 
 RPL8	dictyostelium-discoideum	P13023	rpl8	P13023	8	263	Large ribosomal subunit protein uL2	
 RPL8	fly	FBgn0261602	RpL8	Q9V3G1	54	460	Large ribosomal subunit protein uL2 (60S ribosomal protein L	
 RPL8	human	P62917	RPL8	P62917	50	1001	Large ribosomal subunit protein uL2 (60S ribosomal protein L	
+RPL8	ixodes-scapularis	A0ACM8DHH2	RpL8	A0ACM8DHH2	0	1	Large ribosomal subunit protein uL2	
 RPL8	mus-musculus	P62918	Rpl8	P62918	13	457	Large ribosomal subunit protein uL2	
 RPL8	rattus-norvegicus	P62919	Rpl8	P62919	25	557	Large ribosomal subunit protein uL2	
 RPL8	schizosaccharomyces-pombe	O13672	rpl8	O13672	15	291	Large ribosomal subunit protein eL8	
@@ -1096,6 +1107,7 @@ RPLP0P6	human	Q8NHW5	RPLP0P6	Q8NHW5	8	203	Putative ribosomal protein uL10-like (
 RPLP1	dictyostelium-discoideum	P22684	rplp1	P22684	2	122	Large ribosomal subunit protein P1	
 RPLP1	fly	FBgn0002593	RpLP1	P08570	45	311	Large ribosomal subunit protein P1 (60S acidic ribosomal pro	
 RPLP1	human	P05386	RPLP1	P05386	62	1003	Large ribosomal subunit protein P1 (60S acidic ribosomal pro	
+RPLP1	ixodes-scapularis	A0ACM8DM36	RpLP1	A0ACM8DM36	0	1	Large ribosomal subunit protein P1	
 RPLP1	mus-musculus	P47955	Rplp1	P47955	4	162	Large ribosomal subunit protein P1	
 RPLP1	rattus-norvegicus	P19944	Rplp1	P19944	7	349	Large ribosomal subunit protein P1	
 RPLP1	zebrafish	Q6P5K5	rplp1	Q6P5K5	6	200	Large ribosomal subunit protein P1	

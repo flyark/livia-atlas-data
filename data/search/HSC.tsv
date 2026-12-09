@@ -24,6 +24,7 @@ HSC70-INTERACTING	zebrafish	Q6NX98	st13	Q6NX98	6	33	Hsc70-interacting protein	w
 HSC70-PS1	rattus-norvegicus	M0RCB1	Hsc70-ps1	M0RCB1	27	108	Heat shock cognate 71 kDa protein	
 HSC70CB	fly	FBgn0026418	Hsp110	M9MSL3	36	349	Hsc70Cb, isoform G (Hsc70Cb, isoform H)	w
 HSC70CB	fly	FBgn0026418	Hsp110	M9MSL3	36	349	Hsc70Cb, isoform G (Hsc70Cb, isoform H)	w
+HSC70CB	ixodes-scapularis	A0ACM8DH22	Hsc70Cb	A0ACM8DH22	0	1	heat shock protein 70Cb	
 HSC82	yeast	P15108	HSC82	P15108	17	304	ATP-dependent molecular chaperone HSC82	
 HSCA	escherichia-coli-83333	P0A6Z1	hscA	P0A6Z1	8	84	Chaperone protein HscA	
 HSCA	haemophilus-influenzae	P44669	hscA	P44669	2	64	Chaperone protein HscA homolog	

@@ -76,6 +76,7 @@ TANGO4	fly	FBgn0030365	Tango4	Q9VYQ9	21	162	LD24662p (Transport and golgi organi
 TANGO5	fly	FBgn0052675	Tango5	Q9W2S1	0	51	FI17817p1 (Transport and golgi organization 5, isoform A) (T	
 TANGO6	fly	FBgn0032728	Tango6	Q9VJ29	0	19	Transport and Golgi organization protein 6	
 TANGO6	human	Q9C0B7	TANGO6	Q9C0B7	24	311	Transport and Golgi organization protein 6 homolog (Transmem	
+TANGO6	ixodes-scapularis	A0ACM8DRP3	Tango6	A0ACM8DRP3	0	1	transport and golgi organization 6	
 TANGO6	mus-musculus	Q8C3S2	Tango6	Q8C3S2	0	1	Transport and Golgi organization protein 6 homolog	
 TANGO6	rattus-norvegicus	D4AAU1	Tango6	D4AAU1	0	2	Transport and golgi organization 6 homolog	
 TANGO8	fly	FBgn0040737	Tango8	A1ZB59	0	0	RT03853p (Transport and golgi organization 8)	

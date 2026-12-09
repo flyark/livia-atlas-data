@@ -121,6 +121,53 @@ LOC113839499	zea-mays	A0A1D6L4R8	LOC113839499	A0A1D6L4R8	7	142	Protein TORNADO 1
 LOC114574126	glycine-max	I1LFW0	LOC114574126	I1LFW0	24	669	PHP	
 LOC114819094	glycine-max	A0A368UHG2	LOC114819094	A0A368UHG2	4	300	UDP-glucuronate decarboxylase	
 LOC115072891	zea-mays	A0A1D6I3T4	LOC115072891	A0A1D6I3T4	0	2	Transcription factor jumonji (JmjC) domain-containing protei	
+LOC115308162	ixodes-scapularis	A0ACM8EQH0	l(3)77CDf	A0ACM8EQH0	0	1		
+LOC115308426	ixodes-scapularis	A0ACM8DMF2	RpL23	A0ACM8DMF2	0	1		
+LOC115309139	ixodes-scapularis	A0ACM8F1E9	LOC115309139	A0ACM8F1E9	1	48	C2H2-type domain-containing protein	
+LOC115310104	ixodes-scapularis	A0ACM8G1J2	LOC115310104	A0ACM8G1J2	0	1	bromodomain-containing protein 3	
+LOC115310187	ixodes-scapularis	A0ACM8DPM4	Arp3	A0ACM8DPM4	0	1		
+LOC115310292	ixodes-scapularis	A0ACM8EJB8	LOC115310292	A0ACM8EJB8	5	48	MPN domain-containing protein	
+LOC115311470	ixodes-scapularis	A0ACM8DR32	LOC115311470	A0ACM8DR32	3	48	RecQ-mediated genome instability protein 1	
+LOC115311561	ixodes-scapularis	A0ACM8DR52	LOC115311561	A0ACM8DR52	1	48	MYND-type domain-containing protein	
+LOC115312062	ixodes-scapularis	A0ACM8EFT6	LOC115312062	A0ACM8EFT6	9	48	Protein with SprT-like domain at the N terminus	
+LOC115312583	ixodes-scapularis	A0ACM8EGB9	LOC115312583	A0ACM8EGB9	12	48	SGF29 C-terminal domain-containing protein	
+LOC115313594	ixodes-scapularis	A0ACM8DTE3	LOC115313594	A0ACM8DTE3	2	48	Uncharacterized protein	
+LOC115315548	ixodes-scapularis	A0ACM8FV50	LOC115315548	A0ACM8FV50	5	48	RRP15-like protein	
+LOC115315958	ixodes-scapularis	A0ACM8EVG4	LOC115315958	A0ACM8EVG4	3	48	glycine receptor subunit alpha-3	
+LOC115316493	ixodes-scapularis	A0ACM8DWG2	Srp19	A0ACM8DWG2	0	1		
+LOC115316503	ixodes-scapularis	A0ACM8DW18	LOC115316503	A0ACM8DW18	8	170	Uncharacterized protein	
+LOC115316839	ixodes-scapularis	A0ACM8ERZ4	LOC115316839	A0ACM8ERZ4	3	48	Uncharacterized protein	
+LOC115316938	ixodes-scapularis	A0ACM8DWK4	Psf2	A0ACM8DWK4	0	1		
+LOC115317657	ixodes-scapularis	A0ACM8DXC5	LOC115317657	A0ACM8DXC5	0	1	DNA-directed RNA polymerase III subunit RPC9	
+LOC115317958	ixodes-scapularis	A0ACM8EVE0	LOC115317958	A0ACM8EVE0	5	48	SS18 N-terminal domain-containing protein	
+LOC115318821	ixodes-scapularis	A0ACM8DY91	LOC115318821	A0ACM8DY91	4	48	Matrix-remodeling-associated protein 7 helical domain-contai	
+LOC115319185	ixodes-scapularis	A0ACM8DYW4	Sgf29	A0ACM8DYW4	0	1		
+LOC115319827	ixodes-scapularis	A0ACM8DZL8	Uqcc1	A0ACM8DZL8	0	1		
+LOC115320026	ixodes-scapularis	A0ACM8FDS5	LOC115320026	A0ACM8FDS5	0	1	Cytochrome c oxidase subunit 4	
+LOC115320639	ixodes-scapularis	A0ACM8E0F3	Dhx15	A0ACM8E0F3	0	1		
+LOC115321803	ixodes-scapularis	A0ACM8E218	LOC115321803	A0ACM8E218	0	1	Glutaminyl-peptide cyclotransferase	
+LOC115322390	ixodes-scapularis	A0ACM8E1Z2	RpL29	A0ACM8E1Z2	4	48		
+LOC115323047	ixodes-scapularis	A0ACM8E2N7	LOC115323047	A0ACM8E2N7	2	48	phosphatidylinositol glycan anchor biosynthesis class U prot	
+LOC115323234	ixodes-scapularis	A0ACM8F2Z8	LOC115323234	A0ACM8F2Z8	4	48	C2H2-type domain-containing protein	
+LOC115323536	ixodes-scapularis	A0ACM8F7N0	LOC115323536	A0ACM8F7N0	0	48	Major facilitator superfamily (MFS) profile domain-containin	
+LOC115324102	ixodes-scapularis	A0ACM8EMP3	LOC115324102	A0ACM8EMP3	2	48	Uncharacterized protein	
+LOC115324684	ixodes-scapularis	A0ACM8E439	LOC115324684	A0ACM8E439	0	48	MADF domain-containing protein	
+LOC115325814	ixodes-scapularis	A0ACM8E568	LOC115325814	A0ACM8E568	0	1	mitochondrial import receptor subunit TOM20 homolog	
+LOC115325960	ixodes-scapularis	A0ACM8FA29	LOC115325960	A0ACM8FA29	4	48	Ionotropic glutamate receptor C-terminal domain-containing p	
+LOC115326167	ixodes-scapularis	A0ACM8FII6	LOC115326167	A0ACM8FII6	1	48	ABM domain-containing protein	
+LOC115326398	ixodes-scapularis	A0ACM8E6W6	l(1)G0007	A0ACM8E6W6	0	1		
+LOC115326568	ixodes-scapularis	A0ACM8E766	LOC115326568	A0ACM8E766	6	48	tudor domain-containing protein 1	
+LOC115327145	ixodes-scapularis	A0ACM8G595	LOC115327145	A0ACM8G595	0	1	THAP-type domain-containing protein	
+LOC115327359	ixodes-scapularis	A0ACM8EI80	LOC115327359	A0ACM8EI80	8	48	Uncharacterized protein	
+LOC115328308	ixodes-scapularis	A0ACM8E813	LOC115328308	A0ACM8E813	0	1	Cytochrome c oxidase assembly factor 5	
+LOC115329504	ixodes-scapularis	A0ACM8EA30	eEF1gamma	A0ACM8EA30	0	1		
+LOC115329565	ixodes-scapularis	A0ACM8E9N9	LOC115329565	A0ACM8E9N9	0	48	Copper transport protein	
+LOC115329774	ixodes-scapularis	A0ACM8EAH5	LOC115329774	A0ACM8EAH5	4	48	G-protein coupled receptors family 1 profile domain-containi	
+LOC115330545	ixodes-scapularis	A0ACM8F4G2	LOC115330545	A0ACM8F4G2	0	1	26S proteasome non-ATPase regulatory subunit 1	
+LOC115330725	ixodes-scapularis	A0ACM8ECL4	LOC115330725	A0ACM8ECL4	2	48	Alpha-tubulin N-acetyltransferase	
+LOC115330743	ixodes-scapularis	A0ACM8EC72	vib	A0ACM8EC72	0	1		
+LOC115331440	ixodes-scapularis	A0ACM8ED17	LOC115331440	A0ACM8ED17	1	48	Sulfotransferase domain-containing protein	
+LOC115332430	ixodes-scapularis	A0ACM8G617	LOC115332430	A0ACM8G617	1	48	Sugar transporter SWEET1	
 LOC115333220	glycine-max	I1JK42	LOC115333220	I1JK42	0	2	Protein DETOXIFICATION	
 LOC118471892	zea-mays	A0A1D6PN73	LOC118471892	A0A1D6PN73	0	12	Disease resistance protein RPM1	
 LOC118471899	zea-mays	A0A1D6JNH0	LOC118471899	A0A1D6JNH0	0	55	Dirigent protein	

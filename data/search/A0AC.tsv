@@ -248,6 +248,540 @@ A0ACM8DG08_PBCC3B87A34	virus	A0ACM8DG08_pbcc3b87a34		A0ACM8DG08	1	12	RNA directe
 A0ACM8DG08_PCBDE3A5CC1	virus	A0ACM8DG08_pcbde3a5cc1		A0ACM8DG08	3	12	Capsid protein VP2	
 A0ACM8DG08_PCE37214DF3	virus	A0ACM8DG08_pce37214df3		A0ACM8DG08	1	12	Protein 2C	
 A0ACM8DG08_PF4F9D10764	virus	A0ACM8DG08_pf4f9d10764		A0ACM8DG08	2	12	Capsid protein VP1	
+A0ACM8DGH9	ixodes-scapularis	A0ACM8DGH9	Vps25	A0ACM8DGH9	0	1	Vacuolar protein-sorting-associated protein 25	
+A0ACM8DGH9_IXOSC	ixodes-scapularis	A0ACM8DGH9	Vps25	A0ACM8DGH9	0	1		
+A0ACM8DGN5	ixodes-scapularis	A0ACM8DGN5	Ssu72	A0ACM8DGN5	0	1	RNA polymerase II subunit A C-terminal domain phosphatase SS	
+A0ACM8DGN5_IXOSC	ixodes-scapularis	A0ACM8DGN5	Ssu72	A0ACM8DGN5	0	1		
+A0ACM8DGS0	ixodes-scapularis	A0ACM8DGS0	Nup160	A0ACM8DGS0	0	1	nuclear pore complex protein Nup160	
+A0ACM8DGS0_IXOSC	ixodes-scapularis	A0ACM8DGS0	Nup160	A0ACM8DGS0	0	1		
+A0ACM8DGT7	ixodes-scapularis	A0ACM8DGT7	RpL18	A0ACM8DGT7	0	1	Large ribosomal subunit protein eL18	
+A0ACM8DGT7_IXOSC	ixodes-scapularis	A0ACM8DGT7	RpL18	A0ACM8DGT7	0	1		
+A0ACM8DGW6	ixodes-scapularis	A0ACM8DGW6	LOC8053243	A0ACM8DGW6	2	48	UBC core domain-containing protein	
+A0ACM8DGW6_IXOSC	ixodes-scapularis	A0ACM8DGW6	LOC8053243	A0ACM8DGW6	2	48		
+A0ACM8DH10	ixodes-scapularis	A0ACM8DH10	CIA30	A0ACM8DH10	1	1	NADH:ubiquinone oxidoreductase intermediate-associated prote	
+A0ACM8DH10_IXOSC	ixodes-scapularis	A0ACM8DH10	CIA30	A0ACM8DH10	1	1		
+A0ACM8DH11	ixodes-scapularis	A0ACM8DH11	LOC8030407	A0ACM8DH11	0	1	cyclin-dependent kinase	
+A0ACM8DH11_IXOSC	ixodes-scapularis	A0ACM8DH11	LOC8030407	A0ACM8DH11	0	1		
+A0ACM8DH22	ixodes-scapularis	A0ACM8DH22	Hsc70Cb	A0ACM8DH22	0	1	heat shock protein 70Cb	
+A0ACM8DH22_IXOSC	ixodes-scapularis	A0ACM8DH22	Hsc70Cb	A0ACM8DH22	0	1		
+A0ACM8DH38	ixodes-scapularis	A0ACM8DH38	LOC8035998	A0ACM8DH38	0	1	Elongation factor Tu	
+A0ACM8DH38_IXOSC	ixodes-scapularis	A0ACM8DH38	LOC8035998	A0ACM8DH38	0	1		
+A0ACM8DH54	ixodes-scapularis	A0ACM8DH54	LOC8036016	A0ACM8DH54	0	1	SDE2-like domain-containing protein	
+A0ACM8DH54_IXOSC	ixodes-scapularis	A0ACM8DH54	LOC8036016	A0ACM8DH54	0	1		
+A0ACM8DHA0	ixodes-scapularis	A0ACM8DHA0	Rpn9	A0ACM8DHA0	0	1	26S proteasome non-ATPase regulatory subunit 13	
+A0ACM8DHA0_IXOSC	ixodes-scapularis	A0ACM8DHA0	Rpn9	A0ACM8DHA0	0	1		
+A0ACM8DHC3	ixodes-scapularis	A0ACM8DHC3	LOC8036289	A0ACM8DHC3	0	1	Ubiquitin-like domain-containing protein	
+A0ACM8DHC3_IXOSC	ixodes-scapularis	A0ACM8DHC3	LOC8036289	A0ACM8DHC3	0	1		
+A0ACM8DHH2	ixodes-scapularis	A0ACM8DHH2	RpL8	A0ACM8DHH2	0	1	Large ribosomal subunit protein uL2	
+A0ACM8DHH2_IXOSC	ixodes-scapularis	A0ACM8DHH2	RpL8	A0ACM8DHH2	0	1		
+A0ACM8DHI2	ixodes-scapularis	A0ACM8DHI2	LOC8030797	A0ACM8DHI2	7	48	membrane metallo-endopeptidase-like 1	
+A0ACM8DHI2_IXOSC	ixodes-scapularis	A0ACM8DHI2	LOC8030797	A0ACM8DHI2	7	48		
+A0ACM8DHM3	ixodes-scapularis	A0ACM8DHM3	LOC8026341	A0ACM8DHM3	0	1	poly(A)-specific ribonuclease	
+A0ACM8DHM3_IXOSC	ixodes-scapularis	A0ACM8DHM3	LOC8026341	A0ACM8DHM3	0	1		
+A0ACM8DHR8	ixodes-scapularis	A0ACM8DHR8	ND-B14.5B	A0ACM8DHR8	0	1	NADH dehydrogenase (ubiquinone) B14.5 B subunit	
+A0ACM8DHR8_IXOSC	ixodes-scapularis	A0ACM8DHR8	ND-B14.5B	A0ACM8DHR8	0	1		
+A0ACM8DHS0	ixodes-scapularis	A0ACM8DHS0	Ufc1	A0ACM8DHS0	0	1	Ubiquitin-fold modifier-conjugating enzyme 1	
+A0ACM8DHS0_IXOSC	ixodes-scapularis	A0ACM8DHS0	Ufc1	A0ACM8DHS0	0	1		
+A0ACM8DHT4	ixodes-scapularis	A0ACM8DHT4	LOC8023970	A0ACM8DHT4	4	48	Ig-like domain-containing protein	
+A0ACM8DHT4_IXOSC	ixodes-scapularis	A0ACM8DHT4	LOC8023970	A0ACM8DHT4	4	48		
+A0ACM8DI07	ixodes-scapularis	A0ACM8DI07	LOC8024205	A0ACM8DI07	1	1	Putative rRNA methyltransferase	
+A0ACM8DI07_IXOSC	ixodes-scapularis	A0ACM8DI07	LOC8024205	A0ACM8DI07	1	1		
+A0ACM8DI18	ixodes-scapularis	A0ACM8DI18	mRpL16	A0ACM8DI18	6	48	Large ribosomal subunit protein uL16m	
+A0ACM8DI18_IXOSC	ixodes-scapularis	A0ACM8DI18	mRpL16	A0ACM8DI18	6	48		
+A0ACM8DI22	ixodes-scapularis	A0ACM8DI22	RpL10Ab	A0ACM8DI22	0	1	Ribosomal protein	
+A0ACM8DI22_IXOSC	ixodes-scapularis	A0ACM8DI22	RpL10Ab	A0ACM8DI22	0	1		
+A0ACM8DI27	ixodes-scapularis	A0ACM8DI27	LOC8031218	A0ACM8DI27	2	48	ras association domain-containing protein 1	
+A0ACM8DI27_IXOSC	ixodes-scapularis	A0ACM8DI27	LOC8031218	A0ACM8DI27	2	48		
+A0ACM8DI44	ixodes-scapularis	A0ACM8DI44	Fnta	A0ACM8DI44	4	48	Protein farnesyltransferase/geranylgeranyltransferase type-1	
+A0ACM8DI44_IXOSC	ixodes-scapularis	A0ACM8DI44	Fnta	A0ACM8DI44	4	48		
+A0ACM8DI56	ixodes-scapularis	A0ACM8DI56	RpS20	A0ACM8DI56	0	1	Small ribosomal subunit protein uS10	
+A0ACM8DI56_IXOSC	ixodes-scapularis	A0ACM8DI56	RpS20	A0ACM8DI56	0	1		
+A0ACM8DI72	ixodes-scapularis	A0ACM8DI72	Dhdds	A0ACM8DI72	0	1	Alkyl transferase	
+A0ACM8DI72_IXOSC	ixodes-scapularis	A0ACM8DI72	Dhdds	A0ACM8DI72	0	1		
+A0ACM8DI88	ixodes-scapularis	A0ACM8DI88	MED31	A0ACM8DI88	0	1	Mediator of RNA polymerase II transcription subunit 31	
+A0ACM8DI88_IXOSC	ixodes-scapularis	A0ACM8DI88	MED31	A0ACM8DI88	0	1		
+A0ACM8DIC1	ixodes-scapularis	A0ACM8DIC1	LOC8024482	A0ACM8DIC1	1	48	Major facilitator superfamily (MFS) profile domain-containin	
+A0ACM8DIC1_IXOSC	ixodes-scapularis	A0ACM8DIC1	LOC8024482	A0ACM8DIC1	1	48		
+A0ACM8DID4	ixodes-scapularis	A0ACM8DID4	U2A	A0ACM8DID4	4	48	Probable U2 small nuclear ribonucleoprotein A'	
+A0ACM8DID4_IXOSC	ixodes-scapularis	A0ACM8DID4	U2A	A0ACM8DID4	4	48		
+A0ACM8DIM7	ixodes-scapularis	A0ACM8DIM7	LOC8031699	A0ACM8DIM7	0	1	CMP/dCMP-type deaminase domain-containing protein	
+A0ACM8DIM7_IXOSC	ixodes-scapularis	A0ACM8DIM7	LOC8031699	A0ACM8DIM7	0	1		
+A0ACM8DIW8	ixodes-scapularis	A0ACM8DIW8	Vps4	A0ACM8DIW8	0	1	vesicle-fusing ATPase	
+A0ACM8DIW8_IXOSC	ixodes-scapularis	A0ACM8DIW8	Vps4	A0ACM8DIW8	0	1		
+A0ACM8DJ04	ixodes-scapularis	A0ACM8DJ04	LOC8034129	A0ACM8DJ04	0	1	solute carrier family 25 member 46	
+A0ACM8DJ04_IXOSC	ixodes-scapularis	A0ACM8DJ04	LOC8034129	A0ACM8DJ04	0	1		
+A0ACM8DJ44	ixodes-scapularis	A0ACM8DJ44	Ubc6	A0ACM8DJ44	0	1	E2 ubiquitin-conjugating enzyme	
+A0ACM8DJ44_IXOSC	ixodes-scapularis	A0ACM8DJ44	Ubc6	A0ACM8DJ44	0	1		
+A0ACM8DJI7	ixodes-scapularis	A0ACM8DJI7	RpL35	A0ACM8DJI7	0	1	Large ribosomal subunit protein uL29	
+A0ACM8DJI7_IXOSC	ixodes-scapularis	A0ACM8DJI7	RpL35	A0ACM8DJI7	0	1		
+A0ACM8DJK6	ixodes-scapularis	A0ACM8DJK6	LOC8034828	A0ACM8DJK6	0	1	HIT-type domain-containing protein	
+A0ACM8DJK6_IXOSC	ixodes-scapularis	A0ACM8DJK6	LOC8034828	A0ACM8DJK6	0	1		
+A0ACM8DJN6	ixodes-scapularis	A0ACM8DJN6	LOC8028278	A0ACM8DJN6	0	1	cyclin-dependent kinase	
+A0ACM8DJN6_IXOSC	ixodes-scapularis	A0ACM8DJN6	LOC8028278	A0ACM8DJN6	0	1		
+A0ACM8DJS2	ixodes-scapularis	A0ACM8DJS2	Dp1	A0ACM8DJS2	7	48	Vigilin	
+A0ACM8DJS2_IXOSC	ixodes-scapularis	A0ACM8DJS2	Dp1	A0ACM8DJS2	7	48		
+A0ACM8DJS8	ixodes-scapularis	A0ACM8DJS8	LOC8035243	A0ACM8DJS8	0	1	protein PET100 homolog, mitochondrial	
+A0ACM8DJS8_IXOSC	ixodes-scapularis	A0ACM8DJS8	LOC8035243	A0ACM8DJS8	0	1		
+A0ACM8DJX5	ixodes-scapularis	A0ACM8DJX5	LOC8036202	A0ACM8DJX5	0	1	Malectin domain-containing protein	
+A0ACM8DJX5_IXOSC	ixodes-scapularis	A0ACM8DJX5	LOC8036202	A0ACM8DJX5	0	1		
+A0ACM8DJX8	ixodes-scapularis	A0ACM8DJX8	LOC8036336	A0ACM8DJX8	0	1	LEM domain-containing protein	
+A0ACM8DJX8_IXOSC	ixodes-scapularis	A0ACM8DJX8	LOC8036336	A0ACM8DJX8	0	1		
+A0ACM8DJY9	ixodes-scapularis	A0ACM8DJY9	Phb2	A0ACM8DJY9	0	1	Prohibitin	
+A0ACM8DJY9_IXOSC	ixodes-scapularis	A0ACM8DJY9	Phb2	A0ACM8DJY9	0	1		
+A0ACM8DK00	ixodes-scapularis	A0ACM8DK00	RagA-B	A0ACM8DK00	0	1	Ras-related GTP binding A/B	
+A0ACM8DK00_IXOSC	ixodes-scapularis	A0ACM8DK00	RagA-B	A0ACM8DK00	0	1		
+A0ACM8DKA1	ixodes-scapularis	A0ACM8DKA1	LOC8038907	A0ACM8DKA1	0	1	Mitochondrial import inner membrane translocase subunit	
+A0ACM8DKA1_IXOSC	ixodes-scapularis	A0ACM8DKA1	LOC8038907	A0ACM8DKA1	0	1		
+A0ACM8DKG7	ixodes-scapularis	A0ACM8DKG7	LOC8039881	A0ACM8DKG7	0	1	baculoviral IAP repeat-containing protein 5	
+A0ACM8DKG7_IXOSC	ixodes-scapularis	A0ACM8DKG7	LOC8039881	A0ACM8DKG7	0	1		
+A0ACM8DKR0	ixodes-scapularis	A0ACM8DKR0	LOC8041599	A0ACM8DKR0	0	1	WD repeat-containing protein 3	
+A0ACM8DKR0_IXOSC	ixodes-scapularis	A0ACM8DKR0	LOC8041599	A0ACM8DKR0	0	1		
+A0ACM8DKR6	ixodes-scapularis	A0ACM8DKR6	lace	A0ACM8DKR6	0	1	serine C-palmitoyltransferase	
+A0ACM8DKR6_IXOSC	ixodes-scapularis	A0ACM8DKR6	lace	A0ACM8DKR6	0	1		
+A0ACM8DL06	ixodes-scapularis	A0ACM8DL06	RpII33	A0ACM8DL06	0	1	DNA-directed RNA polymerase II subunit RPB3	
+A0ACM8DL06_IXOSC	ixodes-scapularis	A0ACM8DL06	RpII33	A0ACM8DL06	0	1		
+A0ACM8DL71	ixodes-scapularis	A0ACM8DL71	Lipt2	A0ACM8DL71	8	48	Octanoyl-[acyl-carrier-protein]:protein N-octanoyltransferas	
+A0ACM8DL71_IXOSC	ixodes-scapularis	A0ACM8DL71	Lipt2	A0ACM8DL71	8	48		
+A0ACM8DLD5	ixodes-scapularis	A0ACM8DLD5	NSD	A0ACM8DLD5	0	1	Nuclear receptor binding SET domain protein	
+A0ACM8DLD5_IXOSC	ixodes-scapularis	A0ACM8DLD5	NSD	A0ACM8DLD5	0	1		
+A0ACM8DLI2	ixodes-scapularis	A0ACM8DLI2	RpL5	A0ACM8DLI2	0	1	Large ribosomal subunit protein uL18	
+A0ACM8DLI2_IXOSC	ixodes-scapularis	A0ACM8DLI2	RpL5	A0ACM8DLI2	0	1		
+A0ACM8DLK2	ixodes-scapularis	A0ACM8DLK2	Rab2	A0ACM8DLK2	0	1	RAS oncogene family member Rab2	
+A0ACM8DLK2_IXOSC	ixodes-scapularis	A0ACM8DLK2	Rab2	A0ACM8DLK2	0	1		
+A0ACM8DLN6	ixodes-scapularis	A0ACM8DLN6	vito	A0ACM8DLN6	4	48	Nucleolar protein 12	
+A0ACM8DLN6_IXOSC	ixodes-scapularis	A0ACM8DLN6	vito	A0ACM8DLN6	4	48		
+A0ACM8DLP1	ixodes-scapularis	A0ACM8DLP1	PrBP	A0ACM8DLP1	6	48	Probable cGMP 3',5'-cyclic phosphodiesterase subunit delta	
+A0ACM8DLP1_IXOSC	ixodes-scapularis	A0ACM8DLP1	PrBP	A0ACM8DLP1	6	48		
+A0ACM8DLV4	ixodes-scapularis	A0ACM8DLV4	tsr	A0ACM8DLV4	0	1	ADF-H domain-containing protein	
+A0ACM8DLV4_IXOSC	ixodes-scapularis	A0ACM8DLV4	tsr	A0ACM8DLV4	0	1		
+A0ACM8DLV9	ixodes-scapularis	A0ACM8DLV9	LOC8051173	A0ACM8DLV9	0	1	NADH dehydrogenase [ubiquinone] flavoprotein 1, mitochondria	
+A0ACM8DLV9_IXOSC	ixodes-scapularis	A0ACM8DLV9	LOC8051173	A0ACM8DLV9	0	1		
+A0ACM8DLX1	ixodes-scapularis	A0ACM8DLX1	Ctu2	A0ACM8DLX1	0	1	Cytoplasmic tRNA 2-thiolation protein 2	
+A0ACM8DLX1_IXOSC	ixodes-scapularis	A0ACM8DLX1	Ctu2	A0ACM8DLX1	0	1		
+A0ACM8DM36	ixodes-scapularis	A0ACM8DM36	RpLP1	A0ACM8DM36	0	1	Large ribosomal subunit protein P1	
+A0ACM8DM36_IXOSC	ixodes-scapularis	A0ACM8DM36	RpLP1	A0ACM8DM36	0	1		
+A0ACM8DM42	ixodes-scapularis	A0ACM8DM42	RpL13A	A0ACM8DM42	0	1	Large ribosomal subunit protein uL13	
+A0ACM8DM42_IXOSC	ixodes-scapularis	A0ACM8DM42	RpL13A	A0ACM8DM42	0	1		
+A0ACM8DMF2	ixodes-scapularis	A0ACM8DMF2	RpL23	A0ACM8DMF2	0	1	Large ribosomal subunit protein uL14	
+A0ACM8DMF2_IXOSC	ixodes-scapularis	A0ACM8DMF2	RpL23	A0ACM8DMF2	0	1		
+A0ACM8DMS9	ixodes-scapularis	A0ACM8DMS9	Hlc	A0ACM8DMS9	0	1	RNA helicase	
+A0ACM8DMS9_IXOSC	ixodes-scapularis	A0ACM8DMS9	Hlc	A0ACM8DMS9	0	1		
+A0ACM8DMT5	ixodes-scapularis	A0ACM8DMT5	LOC8037283	A0ACM8DMT5	0	1	Alkylglycerol monooxygenase	
+A0ACM8DMT5_IXOSC	ixodes-scapularis	A0ACM8DMT5	LOC8037283	A0ACM8DMT5	0	1		
+A0ACM8DNC1	ixodes-scapularis	A0ACM8DNC1	Atac1	A0ACM8DNC1	0	1	Ada2a-containing complex component 1	
+A0ACM8DNC1_IXOSC	ixodes-scapularis	A0ACM8DNC1	Atac1	A0ACM8DNC1	0	1		
+A0ACM8DNC5	ixodes-scapularis	A0ACM8DNC5	Ddx1	A0ACM8DNC5	0	1	ATP-dependent RNA helicase	
+A0ACM8DNC5_IXOSC	ixodes-scapularis	A0ACM8DNC5	Ddx1	A0ACM8DNC5	0	1		
+A0ACM8DNE2	ixodes-scapularis	A0ACM8DNE2	LOC8023354	A0ACM8DNE2	0	1	GPN-loop GTPase	
+A0ACM8DNE2_IXOSC	ixodes-scapularis	A0ACM8DNE2	LOC8023354	A0ACM8DNE2	0	1		
+A0ACM8DNY5	ixodes-scapularis	A0ACM8DNY5	VhaSFD	A0ACM8DNY5	0	1	V-type proton ATPase subunit H	
+A0ACM8DNY5_IXOSC	ixodes-scapularis	A0ACM8DNY5	VhaSFD	A0ACM8DNY5	0	1		
+A0ACM8DPG0	ixodes-scapularis	A0ACM8DPG0	RsfS312	A0ACM8DPG0	0	1	Mitochondrial assembly of ribosomal large subunit protein 1	
+A0ACM8DPG0_IXOSC	ixodes-scapularis	A0ACM8DPG0	RsfS312	A0ACM8DPG0	0	1		
+A0ACM8DPM4	ixodes-scapularis	A0ACM8DPM4	Arp3	A0ACM8DPM4	0	1	Actin-like protein 3	
+A0ACM8DPM4_IXOSC	ixodes-scapularis	A0ACM8DPM4	Arp3	A0ACM8DPM4	0	1		
+A0ACM8DPP2	ixodes-scapularis	A0ACM8DPP2	Nc73EF	A0ACM8DPP2	1	48	2-oxoglutarate dehydrogenase, mitochondrial	
+A0ACM8DPP2_IXOSC	ixodes-scapularis	A0ACM8DPP2	Nc73EF	A0ACM8DPP2	1	48		
+A0ACM8DPR2	ixodes-scapularis	A0ACM8DPR2	RpS27	A0ACM8DPR2	0	1	40S ribosomal protein S27	
+A0ACM8DPR2_IXOSC	ixodes-scapularis	A0ACM8DPR2	RpS27	A0ACM8DPR2	0	1		
+A0ACM8DQ66	ixodes-scapularis	A0ACM8DQ66	LOC8053044	A0ACM8DQ66	6	48	Splicing factor YJU2	
+A0ACM8DQ66_IXOSC	ixodes-scapularis	A0ACM8DQ66	LOC8053044	A0ACM8DQ66	6	48		
+A0ACM8DQF1	ixodes-scapularis	A0ACM8DQF1	pum	A0ACM8DQF1	0	1	PUM-HD domain-containing protein	
+A0ACM8DQF1_IXOSC	ixodes-scapularis	A0ACM8DQF1	pum	A0ACM8DQF1	0	1		
+A0ACM8DQG0	ixodes-scapularis	A0ACM8DQG0	LOC8025862	A0ACM8DQG0	0	1	Histone H3	
+A0ACM8DQG0_IXOSC	ixodes-scapularis	A0ACM8DQG0	LOC8025862	A0ACM8DQG0	0	1		
+A0ACM8DQT8	ixodes-scapularis	A0ACM8DQT8	Cpsf5	A0ACM8DQT8	0	1	Cleavage and polyadenylation specificity factor subunit 5	
+A0ACM8DQT8_IXOSC	ixodes-scapularis	A0ACM8DQT8	Cpsf5	A0ACM8DQT8	0	1		
+A0ACM8DQY1	ixodes-scapularis	A0ACM8DQY1	tws	A0ACM8DQY1	0	1	Serine/threonine-protein phosphatase 2A 55 kDa regulatory su	
+A0ACM8DQY1_IXOSC	ixodes-scapularis	A0ACM8DQY1	tws	A0ACM8DQY1	0	1		
+A0ACM8DR32	ixodes-scapularis	A0ACM8DR32	LOC115311470	A0ACM8DR32	3	48	RecQ-mediated genome instability protein 1	
+A0ACM8DR32_IXOSC	ixodes-scapularis	A0ACM8DR32	LOC115311470	A0ACM8DR32	3	48		
+A0ACM8DR52	ixodes-scapularis	A0ACM8DR52	LOC115311561	A0ACM8DR52	1	48	MYND-type domain-containing protein	
+A0ACM8DR52_IXOSC	ixodes-scapularis	A0ACM8DR52	LOC115311561	A0ACM8DR52	1	48		
+A0ACM8DRH8	ixodes-scapularis	A0ACM8DRH8	LOC8034159	A0ACM8DRH8	2	48	proton channel OtopLc	
+A0ACM8DRH8_IXOSC	ixodes-scapularis	A0ACM8DRH8	LOC8034159	A0ACM8DRH8	2	48		
+A0ACM8DRP3	ixodes-scapularis	A0ACM8DRP3	Tango6	A0ACM8DRP3	0	1	transport and golgi organization 6	
+A0ACM8DRP3_IXOSC	ixodes-scapularis	A0ACM8DRP3	Tango6	A0ACM8DRP3	0	1		
+A0ACM8DRT5	ixodes-scapularis	A0ACM8DRT5	Bap55	A0ACM8DRT5	0	1	Brahma associated protein 55kD	
+A0ACM8DRT5_IXOSC	ixodes-scapularis	A0ACM8DRT5	Bap55	A0ACM8DRT5	0	1		
+A0ACM8DRX9	ixodes-scapularis	A0ACM8DRX9	crm	A0ACM8DRX9	0	1	SANT domain-containing protein	
+A0ACM8DRX9_IXOSC	ixodes-scapularis	A0ACM8DRX9	crm	A0ACM8DRX9	0	1		
+A0ACM8DS51	ixodes-scapularis	A0ACM8DS51	Sras	A0ACM8DS51	0	1	CAAX prenyl protease 2	
+A0ACM8DS51_IXOSC	ixodes-scapularis	A0ACM8DS51	Sras	A0ACM8DS51	0	1		
+A0ACM8DSR5	ixodes-scapularis	A0ACM8DSR5	Cul3	A0ACM8DSR5	0	1	Cullin family profile domain-containing protein	
+A0ACM8DSR5_IXOSC	ixodes-scapularis	A0ACM8DSR5	Cul3	A0ACM8DSR5	0	1		
+A0ACM8DT58	ixodes-scapularis	A0ACM8DT58	LOC8034273	A0ACM8DT58	6	48	THAP-type domain-containing protein	
+A0ACM8DT58_IXOSC	ixodes-scapularis	A0ACM8DT58	LOC8034273	A0ACM8DT58	6	48		
+A0ACM8DT79	ixodes-scapularis	A0ACM8DT79	PIG-B	A0ACM8DT79	7	48	Mannosyltransferase	
+A0ACM8DT79_IXOSC	ixodes-scapularis	A0ACM8DT79	PIG-B	A0ACM8DT79	7	48		
+A0ACM8DT91	ixodes-scapularis	A0ACM8DT91	Pur-alpha	A0ACM8DT91	0	1	Purine-rich binding protein-alpha	
+A0ACM8DT91_IXOSC	ixodes-scapularis	A0ACM8DT91	Pur-alpha	A0ACM8DT91	0	1		
+A0ACM8DTD9	ixodes-scapularis	A0ACM8DTD9	LOC8032037	A0ACM8DTD9	0	1	CYRIA/CYRIB Rac1 binding domain-containing protein	
+A0ACM8DTD9_IXOSC	ixodes-scapularis	A0ACM8DTD9	LOC8032037	A0ACM8DTD9	0	1		
+A0ACM8DTE3	ixodes-scapularis	A0ACM8DTE3	LOC115313594	A0ACM8DTE3	2	48	Uncharacterized protein	
+A0ACM8DTE3_IXOSC	ixodes-scapularis	A0ACM8DTE3	LOC115313594	A0ACM8DTE3	2	48		
+A0ACM8DTV5	ixodes-scapularis	A0ACM8DTV5	ATP8B	A0ACM8DTV5	1	48	Phospholipid-transporting ATPase	
+A0ACM8DTV5_IXOSC	ixodes-scapularis	A0ACM8DTV5	ATP8B	A0ACM8DTV5	1	48		
+A0ACM8DU75	ixodes-scapularis	A0ACM8DU75	LOC8031337	A0ACM8DU75	0	48	protein neuralized	
+A0ACM8DU75_IXOSC	ixodes-scapularis	A0ACM8DU75	LOC8031337	A0ACM8DU75	0	48		
+A0ACM8DUA6	ixodes-scapularis	A0ACM8DUA6	pcm	A0ACM8DUA6	0	1	5'-3' exoribonuclease pacman	
+A0ACM8DUA6_IXOSC	ixodes-scapularis	A0ACM8DUA6	pcm	A0ACM8DUA6	0	1		
+A0ACM8DUA9	ixodes-scapularis	A0ACM8DUA9	bbc	A0ACM8DUA9	0	1	diacylglycerol cholinephosphotransferase	
+A0ACM8DUA9_IXOSC	ixodes-scapularis	A0ACM8DUA9	bbc	A0ACM8DUA9	0	1		
+A0ACM8DUN6	ixodes-scapularis	A0ACM8DUN6	LOC8029992	A0ACM8DUN6	0	1	RRM domain-containing protein	
+A0ACM8DUN6_IXOSC	ixodes-scapularis	A0ACM8DUN6	LOC8029992	A0ACM8DUN6	0	1		
+A0ACM8DUT1	ixodes-scapularis	A0ACM8DUT1	mus101	A0ACM8DUT1	0	1	BRCT domain-containing protein	
+A0ACM8DUT1_IXOSC	ixodes-scapularis	A0ACM8DUT1	mus101	A0ACM8DUT1	0	1		
+A0ACM8DUZ3	ixodes-scapularis	A0ACM8DUZ3	mRpS5	A0ACM8DUZ3	0	1	Small ribosomal subunit protein uS5m	
+A0ACM8DUZ3_IXOSC	ixodes-scapularis	A0ACM8DUZ3	mRpS5	A0ACM8DUZ3	0	1		
+A0ACM8DV24	ixodes-scapularis	A0ACM8DV24	LOC8034270	A0ACM8DV24	0	1	Bromo domain-containing protein	
+A0ACM8DV24_IXOSC	ixodes-scapularis	A0ACM8DV24	LOC8034270	A0ACM8DV24	0	1		
+A0ACM8DV81	ixodes-scapularis	A0ACM8DV81	LOC8027714	A0ACM8DV81	2	48	transcription elongation factor, mitochondrial	
+A0ACM8DV81_IXOSC	ixodes-scapularis	A0ACM8DV81	LOC8027714	A0ACM8DV81	2	48		
+A0ACM8DVH8	ixodes-scapularis	A0ACM8DVH8	LOC8035932	A0ACM8DVH8	0	1	Bcl-2 Bcl-2 homology region 1-3 domain-containing protein	
+A0ACM8DVH8_IXOSC	ixodes-scapularis	A0ACM8DVH8	LOC8035932	A0ACM8DVH8	0	1		
+A0ACM8DVS5	ixodes-scapularis	A0ACM8DVS5	Tctp	A0ACM8DVS5	0	1	Translationally-controlled tumor protein homolog	
+A0ACM8DVS5_IXOSC	ixodes-scapularis	A0ACM8DVS5	Tctp	A0ACM8DVS5	0	1		
+A0ACM8DW18	ixodes-scapularis	A0ACM8DW18	LOC115316503	A0ACM8DW18	8	170	Uncharacterized protein	
+A0ACM8DW18_IXOSC	ixodes-scapularis	A0ACM8DW18	LOC115316503	A0ACM8DW18	8	170		
+A0ACM8DWD7	ixodes-scapularis	A0ACM8DWD7	Mo25	A0ACM8DWD7	0	1	calcium binding protein Mo25	
+A0ACM8DWD7_IXOSC	ixodes-scapularis	A0ACM8DWD7	Mo25	A0ACM8DWD7	0	1		
+A0ACM8DWG2	ixodes-scapularis	A0ACM8DWG2	Srp19	A0ACM8DWG2	0	1	signal recognition particle 19	
+A0ACM8DWG2_IXOSC	ixodes-scapularis	A0ACM8DWG2	Srp19	A0ACM8DWG2	0	1		
+A0ACM8DWK4	ixodes-scapularis	A0ACM8DWK4	Psf2	A0ACM8DWK4	0	1	DNA replication complex GINS protein PSF2	
+A0ACM8DWK4_IXOSC	ixodes-scapularis	A0ACM8DWK4	Psf2	A0ACM8DWK4	0	1		
+A0ACM8DXC5	ixodes-scapularis	A0ACM8DXC5	LOC115317657	A0ACM8DXC5	0	1	DNA-directed RNA polymerase III subunit RPC9	
+A0ACM8DXC5_IXOSC	ixodes-scapularis	A0ACM8DXC5	LOC115317657	A0ACM8DXC5	0	1		
+A0ACM8DXK4	ixodes-scapularis	A0ACM8DXK4	LOC8041497	A0ACM8DXK4	0	1	ARID domain-containing protein	
+A0ACM8DXK4_IXOSC	ixodes-scapularis	A0ACM8DXK4	LOC8041497	A0ACM8DXK4	0	1		
+A0ACM8DXQ9	ixodes-scapularis	A0ACM8DXQ9	LOC8040630	A0ACM8DXQ9	2	48	G-protein coupled receptors family 1 profile domain-containi	
+A0ACM8DXQ9_IXOSC	ixodes-scapularis	A0ACM8DXQ9	LOC8040630	A0ACM8DXQ9	2	48		
+A0ACM8DY76	ixodes-scapularis	A0ACM8DY76	Ref1	A0ACM8DY76	0	1	RRM domain-containing protein	
+A0ACM8DY76_IXOSC	ixodes-scapularis	A0ACM8DY76	Ref1	A0ACM8DY76	0	1		
+A0ACM8DY91	ixodes-scapularis	A0ACM8DY91	LOC115318821	A0ACM8DY91	4	48	Matrix-remodeling-associated protein 7 helical domain-contai	
+A0ACM8DY91_IXOSC	ixodes-scapularis	A0ACM8DY91	LOC115318821	A0ACM8DY91	4	48		
+A0ACM8DY94	ixodes-scapularis	A0ACM8DY94	PIG-A	A0ACM8DY94	0	48	phosphatidylinositol N-acetylglucosaminyltransferase	
+A0ACM8DY94_IXOSC	ixodes-scapularis	A0ACM8DY94	PIG-A	A0ACM8DY94	0	48		
+A0ACM8DYN4	ixodes-scapularis	A0ACM8DYN4	MED6	A0ACM8DYN4	0	1	Mediator of RNA polymerase II transcription subunit 6	
+A0ACM8DYN4_IXOSC	ixodes-scapularis	A0ACM8DYN4	MED6	A0ACM8DYN4	0	1		
+A0ACM8DYT1	ixodes-scapularis	A0ACM8DYT1	Nmt	A0ACM8DYT1	2	48	Glycylpeptide N-tetradecanoyltransferase	
+A0ACM8DYT1_IXOSC	ixodes-scapularis	A0ACM8DYT1	Nmt	A0ACM8DYT1	2	48		
+A0ACM8DYV8	ixodes-scapularis	A0ACM8DYV8	LOC8043417	A0ACM8DYV8	1	48	TEP1-F	
+A0ACM8DYV8_IXOSC	ixodes-scapularis	A0ACM8DYV8	LOC8043417	A0ACM8DYV8	1	48		
+A0ACM8DYW4	ixodes-scapularis	A0ACM8DYW4	Sgf29	A0ACM8DYW4	0	1	SGF29 C-terminal domain-containing protein	
+A0ACM8DYW4_IXOSC	ixodes-scapularis	A0ACM8DYW4	Sgf29	A0ACM8DYW4	0	1		
+A0ACM8DZ75	ixodes-scapularis	A0ACM8DZ75	LOC8036787	A0ACM8DZ75	0	1	Adenylate kinase isoenzyme 6 homolog	
+A0ACM8DZ75_IXOSC	ixodes-scapularis	A0ACM8DZ75	LOC8036787	A0ACM8DZ75	0	1		
+A0ACM8DZ77	ixodes-scapularis	A0ACM8DZ77	Sod2	A0ACM8DZ77	0	1	Superoxide dismutase	
+A0ACM8DZ77_IXOSC	ixodes-scapularis	A0ACM8DZ77	Sod2	A0ACM8DZ77	0	1		
+A0ACM8DZL8	ixodes-scapularis	A0ACM8DZL8	Uqcc1	A0ACM8DZL8	0	1	Ubiquinol-cytochrome c chaperone domain-containing protein	
+A0ACM8DZL8_IXOSC	ixodes-scapularis	A0ACM8DZL8	Uqcc1	A0ACM8DZL8	0	1		
+A0ACM8DZS7	ixodes-scapularis	A0ACM8DZS7	VhaAC39-1	A0ACM8DZS7	0	1	V-type proton ATPase subunit	
+A0ACM8DZS7_IXOSC	ixodes-scapularis	A0ACM8DZS7	VhaAC39-1	A0ACM8DZS7	0	1		
+A0ACM8E070	ixodes-scapularis	A0ACM8E070	RpS13	A0ACM8E070	0	1	Small ribosomal subunit protein uS15	
+A0ACM8E070_IXOSC	ixodes-scapularis	A0ACM8E070	RpS13	A0ACM8E070	0	1		
+A0ACM8E0B6	ixodes-scapularis	A0ACM8E0B6	Polr3G	A0ACM8E0B6	0	1	RNA polymerase III subunit G	
+A0ACM8E0B6_IXOSC	ixodes-scapularis	A0ACM8E0B6	Polr3G	A0ACM8E0B6	0	1		
+A0ACM8E0F3	ixodes-scapularis	A0ACM8E0F3	Dhx15	A0ACM8E0F3	0	1	RNA helicase	
+A0ACM8E0F3_IXOSC	ixodes-scapularis	A0ACM8E0F3	Dhx15	A0ACM8E0F3	0	1		
+A0ACM8E0R0	ixodes-scapularis	A0ACM8E0R0	RpL19	A0ACM8E0R0	1	1	Ribosomal protein L19	
+A0ACM8E0R0_IXOSC	ixodes-scapularis	A0ACM8E0R0	RpL19	A0ACM8E0R0	1	1		
+A0ACM8E1I8	ixodes-scapularis	A0ACM8E1I8	LOC8031629	A0ACM8E1I8	0	1	solute carrier family 25 member 40	
+A0ACM8E1I8_IXOSC	ixodes-scapularis	A0ACM8E1I8	LOC8031629	A0ACM8E1I8	0	1		
+A0ACM8E1M9	ixodes-scapularis	A0ACM8E1M9	Cdc5	A0ACM8E1M9	0	1	cell division cycle protein 21	
+A0ACM8E1M9_IXOSC	ixodes-scapularis	A0ACM8E1M9	Cdc5	A0ACM8E1M9	0	1		
+A0ACM8E1X1	ixodes-scapularis	A0ACM8E1X1	LOC8043018	A0ACM8E1X1	0	1	methyl-CpG-binding domain protein 6	
+A0ACM8E1X1_IXOSC	ixodes-scapularis	A0ACM8E1X1	LOC8043018	A0ACM8E1X1	0	1		
+A0ACM8E1Z2	ixodes-scapularis	A0ACM8E1Z2	RpL29	A0ACM8E1Z2	4	48	60S ribosomal protein L29	
+A0ACM8E1Z2_IXOSC	ixodes-scapularis	A0ACM8E1Z2	RpL29	A0ACM8E1Z2	4	48		
+A0ACM8E218	ixodes-scapularis	A0ACM8E218	LOC115321803	A0ACM8E218	0	1	Glutaminyl-peptide cyclotransferase	
+A0ACM8E218_IXOSC	ixodes-scapularis	A0ACM8E218	LOC115321803	A0ACM8E218	0	1		
+A0ACM8E276	ixodes-scapularis	A0ACM8E276	TfIIA-S	A0ACM8E276	0	1	Transcription initiation factor IIA subunit 2	
+A0ACM8E276_IXOSC	ixodes-scapularis	A0ACM8E276	TfIIA-S	A0ACM8E276	0	1		
+A0ACM8E2C1	ixodes-scapularis	A0ACM8E2C1	RpS6	A0ACM8E2C1	0	1	40S ribosomal protein S6	
+A0ACM8E2C1_IXOSC	ixodes-scapularis	A0ACM8E2C1	RpS6	A0ACM8E2C1	0	1		
+A0ACM8E2N7	ixodes-scapularis	A0ACM8E2N7	LOC115323047	A0ACM8E2N7	2	48	phosphatidylinositol glycan anchor biosynthesis class U prot	
+A0ACM8E2N7_IXOSC	ixodes-scapularis	A0ACM8E2N7	LOC115323047	A0ACM8E2N7	2	48		
+A0ACM8E2Y5	ixodes-scapularis	A0ACM8E2Y5	Rab1	A0ACM8E2Y5	0	1	RAS oncogene family member Rab1	
+A0ACM8E2Y5_IXOSC	ixodes-scapularis	A0ACM8E2Y5	Rab1	A0ACM8E2Y5	0	1		
+A0ACM8E3P2	ixodes-scapularis	A0ACM8E3P2	LOC8038937	A0ACM8E3P2	0	1	RNA-binding region-containing protein 3	
+A0ACM8E3P2_IXOSC	ixodes-scapularis	A0ACM8E3P2	LOC8038937	A0ACM8E3P2	0	1		
+A0ACM8E3S3	ixodes-scapularis	A0ACM8E3S3	LOC8039001	A0ACM8E3S3	0	1	Homeobox domain-containing protein	
+A0ACM8E3S3_IXOSC	ixodes-scapularis	A0ACM8E3S3	LOC8039001	A0ACM8E3S3	0	1		
+A0ACM8E422	ixodes-scapularis	A0ACM8E422	LOC8034134	A0ACM8E422	1	48	UDENN domain-containing protein	
+A0ACM8E422_IXOSC	ixodes-scapularis	A0ACM8E422	LOC8034134	A0ACM8E422	1	48		
+A0ACM8E439	ixodes-scapularis	A0ACM8E439	LOC115324684	A0ACM8E439	0	48	MADF domain-containing protein	
+A0ACM8E439_IXOSC	ixodes-scapularis	A0ACM8E439	LOC115324684	A0ACM8E439	0	48		
+A0ACM8E568	ixodes-scapularis	A0ACM8E568	LOC115325814	A0ACM8E568	0	1	mitochondrial import receptor subunit TOM20 homolog	
+A0ACM8E568_IXOSC	ixodes-scapularis	A0ACM8E568	LOC115325814	A0ACM8E568	0	1		
+A0ACM8E5P3	ixodes-scapularis	A0ACM8E5P3	how	A0ACM8E5P3	1	48	K Homology domain-containing protein	
+A0ACM8E5P3_IXOSC	ixodes-scapularis	A0ACM8E5P3	how	A0ACM8E5P3	1	48		
+A0ACM8E5S1	ixodes-scapularis	A0ACM8E5S1	LOC8052207	A0ACM8E5S1	8	48	GATA-type domain-containing protein	
+A0ACM8E5S1_IXOSC	ixodes-scapularis	A0ACM8E5S1	LOC8052207	A0ACM8E5S1	8	48		
+A0ACM8E666	ixodes-scapularis	A0ACM8E666	l(2)k09022	A0ACM8E666	0	1	HEAT repeat-containing protein 1	
+A0ACM8E666_IXOSC	ixodes-scapularis	A0ACM8E666	l(2)k09022	A0ACM8E666	0	1		
+A0ACM8E6S7	ixodes-scapularis	A0ACM8E6S7	Epp	A0ACM8E6S7	3	48	Ecdysteroid-phosphate phosphatase	
+A0ACM8E6S7_IXOSC	ixodes-scapularis	A0ACM8E6S7	Epp	A0ACM8E6S7	3	48		
+A0ACM8E6W6	ixodes-scapularis	A0ACM8E6W6	l(1)G0007	A0ACM8E6W6	0	1	RNA helicase	
+A0ACM8E6W6_IXOSC	ixodes-scapularis	A0ACM8E6W6	l(1)G0007	A0ACM8E6W6	0	1		
+A0ACM8E735	ixodes-scapularis	A0ACM8E735	Pitslre	A0ACM8E735	0	1	cyclin-dependent kinase	
+A0ACM8E735_IXOSC	ixodes-scapularis	A0ACM8E735	Pitslre	A0ACM8E735	0	1		
+A0ACM8E766	ixodes-scapularis	A0ACM8E766	LOC115326568	A0ACM8E766	6	48	tudor domain-containing protein 1	
+A0ACM8E766_IXOSC	ixodes-scapularis	A0ACM8E766	LOC115326568	A0ACM8E766	6	48		
+A0ACM8E7M0	ixodes-scapularis	A0ACM8E7M0	GAA1	A0ACM8E7M0	4	48	GPI-anchor transamidase component GPAA1	
+A0ACM8E7M0_IXOSC	ixodes-scapularis	A0ACM8E7M0	GAA1	A0ACM8E7M0	4	48		
+A0ACM8E7S6	ixodes-scapularis	A0ACM8E7S6	drk	A0ACM8E7S6	0	1	growth factor receptor-bound protein 2 drk	
+A0ACM8E7S6_IXOSC	ixodes-scapularis	A0ACM8E7S6	drk	A0ACM8E7S6	0	1		
+A0ACM8E7Y5	ixodes-scapularis	A0ACM8E7Y5	LOC8034623	A0ACM8E7Y5	5	48	CSD domain-containing protein	
+A0ACM8E7Y5_IXOSC	ixodes-scapularis	A0ACM8E7Y5	LOC8034623	A0ACM8E7Y5	5	48		
+A0ACM8E7Z1	ixodes-scapularis	A0ACM8E7Z1	rl	A0ACM8E7Z1	0	1	Mitogen-activated protein kinase	
+A0ACM8E7Z1_IXOSC	ixodes-scapularis	A0ACM8E7Z1	rl	A0ACM8E7Z1	0	1		
+A0ACM8E813	ixodes-scapularis	A0ACM8E813	LOC115328308	A0ACM8E813	0	1	Cytochrome c oxidase assembly factor 5	
+A0ACM8E813_IXOSC	ixodes-scapularis	A0ACM8E813	LOC115328308	A0ACM8E813	0	1		
+A0ACM8E881	ixodes-scapularis	A0ACM8E881	SPoCk	A0ACM8E881	0	48	Calcium-transporting ATPase	
+A0ACM8E881_IXOSC	ixodes-scapularis	A0ACM8E881	SPoCk	A0ACM8E881	0	48		
+A0ACM8E8B2	ixodes-scapularis	A0ACM8E8B2	LOC8035179	A0ACM8E8B2	0	1	Elongation factor 1-alpha	
+A0ACM8E8B2_IXOSC	ixodes-scapularis	A0ACM8E8B2	LOC8035179	A0ACM8E8B2	0	1		
+A0ACM8E8V1	ixodes-scapularis	A0ACM8E8V1	LOC8054026	A0ACM8E8V1	1	1	Cyclin-K	
+A0ACM8E8V1_IXOSC	ixodes-scapularis	A0ACM8E8V1	LOC8054026	A0ACM8E8V1	1	1		
+A0ACM8E8Y4	ixodes-scapularis	A0ACM8E8Y4	LOC8040320	A0ACM8E8Y4	0	1	deoxyhypusine synthase	
+A0ACM8E8Y4_IXOSC	ixodes-scapularis	A0ACM8E8Y4	LOC8040320	A0ACM8E8Y4	0	1		
+A0ACM8E907	ixodes-scapularis	A0ACM8E907	LOC8038365	A0ACM8E907	3	48	peroxidase	
+A0ACM8E907_IXOSC	ixodes-scapularis	A0ACM8E907	LOC8038365	A0ACM8E907	3	48		
+A0ACM8E9F1	ixodes-scapularis	A0ACM8E9F1	Nufip	A0ACM8E9F1	0	1	C2H2-type domain-containing protein	
+A0ACM8E9F1_IXOSC	ixodes-scapularis	A0ACM8E9F1	Nufip	A0ACM8E9F1	0	1		
+A0ACM8E9G1	ixodes-scapularis	A0ACM8E9G1	LOC8032442	A0ACM8E9G1	0	48	N-acetyl-D-glucosamine kinase	
+A0ACM8E9G1_IXOSC	ixodes-scapularis	A0ACM8E9G1	LOC8032442	A0ACM8E9G1	0	48		
+A0ACM8E9I9	ixodes-scapularis	A0ACM8E9I9	MetRS	A0ACM8E9I9	0	1	Methionine--tRNA ligase, cytoplasmic	
+A0ACM8E9I9_IXOSC	ixodes-scapularis	A0ACM8E9I9	MetRS	A0ACM8E9I9	0	1		
+A0ACM8E9N9	ixodes-scapularis	A0ACM8E9N9	LOC115329565	A0ACM8E9N9	0	48	Copper transport protein	
+A0ACM8E9N9_IXOSC	ixodes-scapularis	A0ACM8E9N9	LOC115329565	A0ACM8E9N9	0	48		
+A0ACM8E9Q8	ixodes-scapularis	A0ACM8E9Q8	LOC8037103	A0ACM8E9Q8	4	48	KICSTOR complex protein kaptin	
+A0ACM8E9Q8_IXOSC	ixodes-scapularis	A0ACM8E9Q8	LOC8037103	A0ACM8E9Q8	4	48		
+A0ACM8E9S2	ixodes-scapularis	A0ACM8E9S2	E(bx)	A0ACM8E9S2	0	1	nucleosome-remodeling factor subunit NURF301 E(bx)	
+A0ACM8E9S2_IXOSC	ixodes-scapularis	A0ACM8E9S2	E(bx)	A0ACM8E9S2	0	1		
+A0ACM8EA30	ixodes-scapularis	A0ACM8EA30	eEF1gamma	A0ACM8EA30	0	1	Elongation factor 1-gamma	
+A0ACM8EA30_IXOSC	ixodes-scapularis	A0ACM8EA30	eEF1gamma	A0ACM8EA30	0	1		
+A0ACM8EAG5	ixodes-scapularis	A0ACM8EAG5	LOC8032742	A0ACM8EAG5	0	1	DUF155 domain-containing protein	
+A0ACM8EAG5_IXOSC	ixodes-scapularis	A0ACM8EAG5	LOC8032742	A0ACM8EAG5	0	1		
+A0ACM8EAH5	ixodes-scapularis	A0ACM8EAH5	LOC115329774	A0ACM8EAH5	4	48	G-protein coupled receptors family 1 profile domain-containi	
+A0ACM8EAH5_IXOSC	ixodes-scapularis	A0ACM8EAH5	LOC115329774	A0ACM8EAH5	4	48		
+A0ACM8EAP4	ixodes-scapularis	A0ACM8EAP4	pasilla	A0ACM8EAP4	0	1	K Homology domain-containing protein	
+A0ACM8EAP4_IXOSC	ixodes-scapularis	A0ACM8EAP4	pasilla	A0ACM8EAP4	0	1		
+A0ACM8EBN9	ixodes-scapularis	A0ACM8EBN9	LOC8029830	A0ACM8EBN9	0	1	Uncharacterized protein	
+A0ACM8EBN9_IXOSC	ixodes-scapularis	A0ACM8EBN9	LOC8029830	A0ACM8EBN9	0	1		
+A0ACM8EC01	ixodes-scapularis	A0ACM8EC01	Tbca	A0ACM8EC01	0	1	Tubulin-specific chaperone A	
+A0ACM8EC01_IXOSC	ixodes-scapularis	A0ACM8EC01	Tbca	A0ACM8EC01	0	1		
+A0ACM8EC72	ixodes-scapularis	A0ACM8EC72	vib	A0ACM8EC72	0	1	PITP domain-containing protein	
+A0ACM8EC72_IXOSC	ixodes-scapularis	A0ACM8EC72	vib	A0ACM8EC72	0	1		
+A0ACM8ECL4	ixodes-scapularis	A0ACM8ECL4	LOC115330725	A0ACM8ECL4	2	48	Alpha-tubulin N-acetyltransferase	
+A0ACM8ECL4_IXOSC	ixodes-scapularis	A0ACM8ECL4	LOC115330725	A0ACM8ECL4	2	48		
+A0ACM8ECM5	ixodes-scapularis	A0ACM8ECM5	LOC8029621	A0ACM8ECM5	0	1	protein NEDD1	
+A0ACM8ECM5_IXOSC	ixodes-scapularis	A0ACM8ECM5	LOC8029621	A0ACM8ECM5	0	1		
+A0ACM8ED17	ixodes-scapularis	A0ACM8ED17	LOC115331440	A0ACM8ED17	1	48	Sulfotransferase domain-containing protein	
+A0ACM8ED17_IXOSC	ixodes-scapularis	A0ACM8ED17	LOC115331440	A0ACM8ED17	1	48		
+A0ACM8ED99	ixodes-scapularis	A0ACM8ED99	cyp33	A0ACM8ED99	0	1	Peptidyl-prolyl cis-trans isomerase E	
+A0ACM8ED99_IXOSC	ixodes-scapularis	A0ACM8ED99	cyp33	A0ACM8ED99	0	1		
+A0ACM8EEJ2	ixodes-scapularis	A0ACM8EEJ2	LOC8039062	A0ACM8EEJ2	2	48	phosphoethanolamine N-methyltransferase	
+A0ACM8EEJ2_IXOSC	ixodes-scapularis	A0ACM8EEJ2	LOC8039062	A0ACM8EEJ2	2	48		
+A0ACM8EF20	ixodes-scapularis	A0ACM8EF20	LOC8052057	A0ACM8EF20	0	1	12S rRNA N4-methylcytidine methyltransferase	
+A0ACM8EF20_IXOSC	ixodes-scapularis	A0ACM8EF20	LOC8052057	A0ACM8EF20	0	1		
+A0ACM8EFA7	ixodes-scapularis	A0ACM8EFA7	LOC8033365	A0ACM8EFA7	3	48	Centrosomal protein of 44 kDa	
+A0ACM8EFA7_IXOSC	ixodes-scapularis	A0ACM8EFA7	LOC8033365	A0ACM8EFA7	3	48		
+A0ACM8EFF8	ixodes-scapularis	A0ACM8EFF8	eIF3c	A0ACM8EFF8	1	1	Eukaryotic translation initiation factor 3 subunit C	
+A0ACM8EFF8_IXOSC	ixodes-scapularis	A0ACM8EFF8	eIF3c	A0ACM8EFF8	1	1		
+A0ACM8EFG4	ixodes-scapularis	A0ACM8EFG4	RpL18A	A0ACM8EFG4	6	48	60S ribosomal protein L18a	
+A0ACM8EFG4_IXOSC	ixodes-scapularis	A0ACM8EFG4	RpL18A	A0ACM8EFG4	6	48		
+A0ACM8EFS4	ixodes-scapularis	A0ACM8EFS4	LOC8052274	A0ACM8EFS4	5	48	Uncharacterized protein	
+A0ACM8EFS4_IXOSC	ixodes-scapularis	A0ACM8EFS4	LOC8052274	A0ACM8EFS4	5	48		
+A0ACM8EFT6	ixodes-scapularis	A0ACM8EFT6	LOC115312062	A0ACM8EFT6	9	48	Protein with SprT-like domain at the N terminus	
+A0ACM8EFT6_IXOSC	ixodes-scapularis	A0ACM8EFT6	LOC115312062	A0ACM8EFT6	9	48		
+A0ACM8EG24	ixodes-scapularis	A0ACM8EG24	l(2)37Cd	A0ACM8EG24	0	1	general transcription factor IIIC subunit l(2)37Cd	
+A0ACM8EG24_IXOSC	ixodes-scapularis	A0ACM8EG24	l(2)37Cd	A0ACM8EG24	0	1		
+A0ACM8EGB9	ixodes-scapularis	A0ACM8EGB9	LOC115312583	A0ACM8EGB9	12	48	SGF29 C-terminal domain-containing protein	
+A0ACM8EGB9_IXOSC	ixodes-scapularis	A0ACM8EGB9	LOC115312583	A0ACM8EGB9	12	48		
+A0ACM8EGE6	ixodes-scapularis	A0ACM8EGE6	LOC120837051	A0ACM8EGE6	2	48	CCHC-type domain-containing protein	
+A0ACM8EGE6_IXOSC	ixodes-scapularis	A0ACM8EGE6	LOC120837051	A0ACM8EGE6	2	48		
+A0ACM8EGL9	ixodes-scapularis	A0ACM8EGL9	LOC8032063	A0ACM8EGL9	3	48	CDK5 regulatory subunit-associated protein 3	
+A0ACM8EGL9_IXOSC	ixodes-scapularis	A0ACM8EGL9	LOC8032063	A0ACM8EGL9	3	48		
+A0ACM8EGQ2	ixodes-scapularis	A0ACM8EGQ2	LOC120837135	A0ACM8EGQ2	0	1	Large ribosomal subunit protein uL22m	
+A0ACM8EGQ2_IXOSC	ixodes-scapularis	A0ACM8EGQ2	LOC120837135	A0ACM8EGQ2	0	1		
+A0ACM8EGY7	ixodes-scapularis	A0ACM8EGY7	LOC8032832	A0ACM8EGY7	0	1	Dynactin subunit 1	
+A0ACM8EGY7_IXOSC	ixodes-scapularis	A0ACM8EGY7	LOC8032832	A0ACM8EGY7	0	1		
+A0ACM8EI80	ixodes-scapularis	A0ACM8EI80	LOC115327359	A0ACM8EI80	8	48	Uncharacterized protein	
+A0ACM8EI80_IXOSC	ixodes-scapularis	A0ACM8EI80	LOC115327359	A0ACM8EI80	8	48		
+A0ACM8EIB0	ixodes-scapularis	A0ACM8EIB0	p23	A0ACM8EIB0	5	48	CS domain-containing protein	
+A0ACM8EIB0_IXOSC	ixodes-scapularis	A0ACM8EIB0	p23	A0ACM8EIB0	5	48		
+A0ACM8EIP8	ixodes-scapularis	A0ACM8EIP8	LOC120837919	A0ACM8EIP8	5	48	Uncharacterized protein	
+A0ACM8EIP8_IXOSC	ixodes-scapularis	A0ACM8EIP8	LOC120837919	A0ACM8EIP8	5	48		
+A0ACM8EIW2	ixodes-scapularis	A0ACM8EIW2	Moe	A0ACM8EIW2	0	1	Moesin/ezrin/radixin homolog 1	
+A0ACM8EIW2_IXOSC	ixodes-scapularis	A0ACM8EIW2	Moe	A0ACM8EIW2	0	1		
+A0ACM8EJA8	ixodes-scapularis	A0ACM8EJA8	LOC120837801	A0ACM8EJA8	2	48	Uncharacterized protein	
+A0ACM8EJA8_IXOSC	ixodes-scapularis	A0ACM8EJA8	LOC120837801	A0ACM8EJA8	2	48		
+A0ACM8EJB3	ixodes-scapularis	A0ACM8EJB3	Alg1	A0ACM8EJB3	3	48	Glycosyltransferase subfamily 4-like N-terminal domain-conta	
+A0ACM8EJB3_IXOSC	ixodes-scapularis	A0ACM8EJB3	Alg1	A0ACM8EJB3	3	48		
+A0ACM8EJB8	ixodes-scapularis	A0ACM8EJB8	LOC115310292	A0ACM8EJB8	5	48	MPN domain-containing protein	
+A0ACM8EJB8_IXOSC	ixodes-scapularis	A0ACM8EJB8	LOC115310292	A0ACM8EJB8	5	48		
+A0ACM8EJQ9	ixodes-scapularis	A0ACM8EJQ9	LOC120838707	A0ACM8EJQ9	6	48	CCHC-type domain-containing protein	
+A0ACM8EJQ9_IXOSC	ixodes-scapularis	A0ACM8EJQ9	LOC120838707	A0ACM8EJQ9	6	48		
+A0ACM8EJR5	ixodes-scapularis	A0ACM8EJR5	atl	A0ACM8EJR5	0	1	GB1/RHD3-type G domain-containing protein	
+A0ACM8EJR5_IXOSC	ixodes-scapularis	A0ACM8EJR5	atl	A0ACM8EJR5	0	1		
+A0ACM8EJS7	ixodes-scapularis	A0ACM8EJS7	LOC120838732	A0ACM8EJS7	4	48	Down syndrome cell adhesion molecule	
+A0ACM8EJS7_IXOSC	ixodes-scapularis	A0ACM8EJS7	LOC120838732	A0ACM8EJS7	4	48		
+A0ACM8EL75	ixodes-scapularis	A0ACM8EL75	bai	A0ACM8EL75	0	1	GOLD domain-containing protein	
+A0ACM8EL75_IXOSC	ixodes-scapularis	A0ACM8EL75	bai	A0ACM8EL75	0	1		
+A0ACM8ELB9	ixodes-scapularis	A0ACM8ELB9	LOC120838406	A0ACM8ELB9	6	48	Coatomer subunit zeta	
+A0ACM8ELB9_IXOSC	ixodes-scapularis	A0ACM8ELB9	LOC120838406	A0ACM8ELB9	6	48		
+A0ACM8ELU6	ixodes-scapularis	A0ACM8ELU6	LOC120839291	A0ACM8ELU6	0	1	AMP-binding enzyme C-terminal domain-containing protein	
+A0ACM8ELU6_IXOSC	ixodes-scapularis	A0ACM8ELU6	LOC120839291	A0ACM8ELU6	0	1		
+A0ACM8EMN3	ixodes-scapularis	A0ACM8EMN3	LOC120839563	A0ACM8EMN3	6	48	Uncharacterized protein	
+A0ACM8EMN3_IXOSC	ixodes-scapularis	A0ACM8EMN3	LOC120839563	A0ACM8EMN3	6	48		
+A0ACM8EMP3	ixodes-scapularis	A0ACM8EMP3	LOC115324102	A0ACM8EMP3	2	48	Uncharacterized protein	
+A0ACM8EMP3_IXOSC	ixodes-scapularis	A0ACM8EMP3	LOC115324102	A0ACM8EMP3	2	48		
+A0ACM8EN90	ixodes-scapularis	A0ACM8EN90	retm	A0ACM8EN90	0	1	real-time	
+A0ACM8EN90_IXOSC	ixodes-scapularis	A0ACM8EN90	retm	A0ACM8EN90	0	1		
+A0ACM8EPU5	ixodes-scapularis	A0ACM8EPU5	LOC8030148	A0ACM8EPU5	1	48	Fibronectin type-III domain-containing protein	
+A0ACM8EPU5_IXOSC	ixodes-scapularis	A0ACM8EPU5	LOC8030148	A0ACM8EPU5	1	48		
+A0ACM8EQH0	ixodes-scapularis	A0ACM8EQH0	l(3)77CDf	A0ACM8EQH0	0	1	Phosphatidylserine synthase	
+A0ACM8EQH0_IXOSC	ixodes-scapularis	A0ACM8EQH0	l(3)77CDf	A0ACM8EQH0	0	1		
+A0ACM8ERK0	ixodes-scapularis	A0ACM8ERK0	RpS12	A0ACM8ERK0	0	1	40S ribosomal protein S12	
+A0ACM8ERK0_IXOSC	ixodes-scapularis	A0ACM8ERK0	RpS12	A0ACM8ERK0	0	1		
+A0ACM8ERQ2	ixodes-scapularis	A0ACM8ERQ2	LOC120841641	A0ACM8ERQ2	5	48	CCHC-type domain-containing protein	
+A0ACM8ERQ2_IXOSC	ixodes-scapularis	A0ACM8ERQ2	LOC120841641	A0ACM8ERQ2	5	48		
+A0ACM8ERZ4	ixodes-scapularis	A0ACM8ERZ4	LOC115316839	A0ACM8ERZ4	3	48	Uncharacterized protein	
+A0ACM8ERZ4_IXOSC	ixodes-scapularis	A0ACM8ERZ4	LOC115316839	A0ACM8ERZ4	3	48		
+A0ACM8ETC1	ixodes-scapularis	A0ACM8ETC1	LOC120842245	A0ACM8ETC1	1	1	EF-hand domain-containing protein	
+A0ACM8ETC1_IXOSC	ixodes-scapularis	A0ACM8ETC1	LOC120842245	A0ACM8ETC1	1	1		
+A0ACM8EUX0	ixodes-scapularis	A0ACM8EUX0	LOC120842904	A0ACM8EUX0	3	48	Uncharacterized protein	
+A0ACM8EUX0_IXOSC	ixodes-scapularis	A0ACM8EUX0	LOC120842904	A0ACM8EUX0	3	48		
+A0ACM8EVE0	ixodes-scapularis	A0ACM8EVE0	LOC115317958	A0ACM8EVE0	5	48	SS18 N-terminal domain-containing protein	
+A0ACM8EVE0_IXOSC	ixodes-scapularis	A0ACM8EVE0	LOC115317958	A0ACM8EVE0	5	48		
+A0ACM8EVG4	ixodes-scapularis	A0ACM8EVG4	LOC115315958	A0ACM8EVG4	3	48	glycine receptor subunit alpha-3	
+A0ACM8EVG4_IXOSC	ixodes-scapularis	A0ACM8EVG4	LOC115315958	A0ACM8EVG4	3	48		
+A0ACM8EX34	ixodes-scapularis	A0ACM8EX34	LOC8023757	A0ACM8EX34	16	48	nuclear receptor subfamily 1 group I member 3	
+A0ACM8EX34_IXOSC	ixodes-scapularis	A0ACM8EX34	LOC8023757	A0ACM8EX34	16	48		
+A0ACM8EXL2	ixodes-scapularis	A0ACM8EXL2	LOC120844037	A0ACM8EXL2	0	1	Uncharacterized protein	
+A0ACM8EXL2_IXOSC	ixodes-scapularis	A0ACM8EXL2	LOC120844037	A0ACM8EXL2	0	1		
+A0ACM8EZ50	ixodes-scapularis	A0ACM8EZ50	LOC120844742	A0ACM8EZ50	0	1	nicotinamide N-methyltransferase	
+A0ACM8EZ50_IXOSC	ixodes-scapularis	A0ACM8EZ50	LOC120844742	A0ACM8EZ50	0	1		
+A0ACM8EZ55	ixodes-scapularis	A0ACM8EZ55	LOC8039705	A0ACM8EZ55	2	48	CRAL-TRIO domain-containing protein	
+A0ACM8EZ55_IXOSC	ixodes-scapularis	A0ACM8EZ55	LOC8039705	A0ACM8EZ55	2	48		
+A0ACM8F1E9	ixodes-scapularis	A0ACM8F1E9	LOC115309139	A0ACM8F1E9	1	48	C2H2-type domain-containing protein	
+A0ACM8F1E9_IXOSC	ixodes-scapularis	A0ACM8F1E9	LOC115309139	A0ACM8F1E9	1	48		
+A0ACM8F274	ixodes-scapularis	A0ACM8F274	Ranbp21	A0ACM8F274	0	1	exportin-5-like protein Ranbp21	
+A0ACM8F274_IXOSC	ixodes-scapularis	A0ACM8F274	Ranbp21	A0ACM8F274	0	1		
+A0ACM8F2I0	ixodes-scapularis	A0ACM8F2I0	LOC8024689	A0ACM8F2I0	6	48	Pre-mRNA-splicing factor 38	
+A0ACM8F2I0_IXOSC	ixodes-scapularis	A0ACM8F2I0	LOC8024689	A0ACM8F2I0	6	48		
+A0ACM8F2Z8	ixodes-scapularis	A0ACM8F2Z8	LOC115323234	A0ACM8F2Z8	4	48	C2H2-type domain-containing protein	
+A0ACM8F2Z8_IXOSC	ixodes-scapularis	A0ACM8F2Z8	LOC115323234	A0ACM8F2Z8	4	48		
+A0ACM8F4G2	ixodes-scapularis	A0ACM8F4G2	LOC115330545	A0ACM8F4G2	0	1	26S proteasome non-ATPase regulatory subunit 1	
+A0ACM8F4G2_IXOSC	ixodes-scapularis	A0ACM8F4G2	LOC115330545	A0ACM8F4G2	0	1		
+A0ACM8F4R0	ixodes-scapularis	A0ACM8F4R0	RNaseZ	A0ACM8F4R0	0	1	ribonuclease Z	
+A0ACM8F4R0_IXOSC	ixodes-scapularis	A0ACM8F4R0	RNaseZ	A0ACM8F4R0	0	1		
+A0ACM8F642	ixodes-scapularis	A0ACM8F642	eco	A0ACM8F642	0	1	Establishment of cohesion	
+A0ACM8F642_IXOSC	ixodes-scapularis	A0ACM8F642	eco	A0ACM8F642	0	1		
+A0ACM8F6M0	ixodes-scapularis	A0ACM8F6M0	obe	A0ACM8F6M0	0	1	Activating signal cointegrator 1 complex subunit 3	
+A0ACM8F6M0_IXOSC	ixodes-scapularis	A0ACM8F6M0	obe	A0ACM8F6M0	0	1		
+A0ACM8F7N0	ixodes-scapularis	A0ACM8F7N0	LOC115323536	A0ACM8F7N0	0	48	Major facilitator superfamily (MFS) profile domain-containin	
+A0ACM8F7N0_IXOSC	ixodes-scapularis	A0ACM8F7N0	LOC115323536	A0ACM8F7N0	0	48		
+A0ACM8F7X3	ixodes-scapularis	A0ACM8F7X3	FASN1	A0ACM8F7X3	0	1	Fatty acid synthase	
+A0ACM8F7X3_IXOSC	ixodes-scapularis	A0ACM8F7X3	FASN1	A0ACM8F7X3	0	1		
+A0ACM8F7Y0	ixodes-scapularis	A0ACM8F7Y0	LOC120849471	A0ACM8F7Y0	5	48	Ig-like domain-containing protein	
+A0ACM8F7Y0_IXOSC	ixodes-scapularis	A0ACM8F7Y0	LOC120849471	A0ACM8F7Y0	5	48		
+A0ACM8F867	ixodes-scapularis	A0ACM8F867	und	A0ACM8F867	0	1	Methionine aminopeptidase 2	
+A0ACM8F867_IXOSC	ixodes-scapularis	A0ACM8F867	und	A0ACM8F867	0	1		
+A0ACM8FA29	ixodes-scapularis	A0ACM8FA29	LOC115325960	A0ACM8FA29	4	48	Ionotropic glutamate receptor C-terminal domain-containing p	
+A0ACM8FA29_IXOSC	ixodes-scapularis	A0ACM8FA29	LOC115325960	A0ACM8FA29	4	48		
+A0ACM8FAP0	ixodes-scapularis	A0ACM8FAP0	LOC8040673	A0ACM8FAP0	0	1	RRM domain-containing protein	
+A0ACM8FAP0_IXOSC	ixodes-scapularis	A0ACM8FAP0	LOC8040673	A0ACM8FAP0	0	1		
+A0ACM8FAQ2	ixodes-scapularis	A0ACM8FAQ2	LOC8025930	A0ACM8FAQ2	10	48	BTB domain-containing protein	
+A0ACM8FAQ2_IXOSC	ixodes-scapularis	A0ACM8FAQ2	LOC8025930	A0ACM8FAQ2	10	48		
+A0ACM8FB73	ixodes-scapularis	A0ACM8FB73	Sf3b3	A0ACM8FB73	1	1	Splicing factor 3B subunit 3	
+A0ACM8FB73_IXOSC	ixodes-scapularis	A0ACM8FB73	Sf3b3	A0ACM8FB73	1	1		
+A0ACM8FBV8	ixodes-scapularis	A0ACM8FBV8	LOC8051686	A0ACM8FBV8	0	1	BAT2 N-terminal domain-containing protein	
+A0ACM8FBV8_IXOSC	ixodes-scapularis	A0ACM8FBV8	LOC8051686	A0ACM8FBV8	0	1		
+A0ACM8FBW5	ixodes-scapularis	A0ACM8FBW5	raw	A0ACM8FBW5	0	1	NDT-like domain-containing protein raw	
+A0ACM8FBW5_IXOSC	ixodes-scapularis	A0ACM8FBW5	raw	A0ACM8FBW5	0	1		
+A0ACM8FC71	ixodes-scapularis	A0ACM8FC71	RpL6	A0ACM8FC71	0	1	60S ribosomal protein L6	
+A0ACM8FC71_IXOSC	ixodes-scapularis	A0ACM8FC71	RpL6	A0ACM8FC71	0	1		
+A0ACM8FCC6	ixodes-scapularis	A0ACM8FCC6	LOC8028329	A0ACM8FCC6	4	48	glycine-rich cell wall structural protein	
+A0ACM8FCC6_IXOSC	ixodes-scapularis	A0ACM8FCC6	LOC8028329	A0ACM8FCC6	4	48		
+A0ACM8FCF0	ixodes-scapularis	A0ACM8FCF0	LOC8050721	A0ACM8FCF0	4	48	Ribonuclease P/MRP protein subunit POP5	
+A0ACM8FCF0_IXOSC	ixodes-scapularis	A0ACM8FCF0	LOC8050721	A0ACM8FCF0	4	48		
+A0ACM8FCK4	ixodes-scapularis	A0ACM8FCK4	LOC8025463	A0ACM8FCK4	0	1	adenylate kinase	
+A0ACM8FCK4_IXOSC	ixodes-scapularis	A0ACM8FCK4	LOC8025463	A0ACM8FCK4	0	1		
+A0ACM8FCR7	ixodes-scapularis	A0ACM8FCR7	LOC8024827	A0ACM8FCR7	5	48	GATA-type domain-containing protein	
+A0ACM8FCR7_IXOSC	ixodes-scapularis	A0ACM8FCR7	LOC8024827	A0ACM8FCR7	5	48		
+A0ACM8FCW2	ixodes-scapularis	A0ACM8FCW2	LOC8051438	A0ACM8FCW2	0	1	Fatty acid desaturase domain-containing protein	
+A0ACM8FCW2_IXOSC	ixodes-scapularis	A0ACM8FCW2	LOC8051438	A0ACM8FCW2	0	1		
+A0ACM8FD52	ixodes-scapularis	A0ACM8FD52	kuz	A0ACM8FD52	0	1	ADAM10 endopeptidase	
+A0ACM8FD52_IXOSC	ixodes-scapularis	A0ACM8FD52	kuz	A0ACM8FD52	0	1		
+A0ACM8FD90	ixodes-scapularis	A0ACM8FD90	Nacalpha	A0ACM8FD90	9	48	NAC-A/B domain-containing protein	
+A0ACM8FD90_IXOSC	ixodes-scapularis	A0ACM8FD90	Nacalpha	A0ACM8FD90	9	48		
+A0ACM8FDS5	ixodes-scapularis	A0ACM8FDS5	LOC115320026	A0ACM8FDS5	0	1	Cytochrome c oxidase subunit 4	
+A0ACM8FDS5_IXOSC	ixodes-scapularis	A0ACM8FDS5	LOC115320026	A0ACM8FDS5	0	1		
+A0ACM8FE07	ixodes-scapularis	A0ACM8FE07	LOC120839686	A0ACM8FE07	2	48	Alpha-latrotoxin	
+A0ACM8FE07_IXOSC	ixodes-scapularis	A0ACM8FE07	LOC120839686	A0ACM8FE07	2	48		
+A0ACM8FFV2	ixodes-scapularis	A0ACM8FFV2	LOC8029670	A0ACM8FFV2	2	48	Uncharacterized protein	
+A0ACM8FFV2_IXOSC	ixodes-scapularis	A0ACM8FFV2	LOC8029670	A0ACM8FFV2	2	48		
+A0ACM8FG68	ixodes-scapularis	A0ACM8FG68	mbl	A0ACM8FG68	0	1	C3H1-type domain-containing protein	
+A0ACM8FG68_IXOSC	ixodes-scapularis	A0ACM8FG68	mbl	A0ACM8FG68	0	1		
+A0ACM8FHJ1	ixodes-scapularis	A0ACM8FHJ1	LOC8052641	A0ACM8FHJ1	1	48	ZP domain-containing protein	
+A0ACM8FHJ1_IXOSC	ixodes-scapularis	A0ACM8FHJ1	LOC8052641	A0ACM8FHJ1	1	48		
+A0ACM8FIC2	ixodes-scapularis	A0ACM8FIC2	LOC8027571	A0ACM8FIC2	0	1	RRM domain-containing protein	
+A0ACM8FIC2_IXOSC	ixodes-scapularis	A0ACM8FIC2	LOC8027571	A0ACM8FIC2	0	1		
+A0ACM8FII6	ixodes-scapularis	A0ACM8FII6	LOC115326167	A0ACM8FII6	1	48	ABM domain-containing protein	
+A0ACM8FII6_IXOSC	ixodes-scapularis	A0ACM8FII6	LOC115326167	A0ACM8FII6	1	48		
+A0ACM8FK07	ixodes-scapularis	A0ACM8FK07	ND-39	A0ACM8FK07	0	1	NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 9	
+A0ACM8FK07_IXOSC	ixodes-scapularis	A0ACM8FK07	ND-39	A0ACM8FK07	0	1		
+A0ACM8FK32	ixodes-scapularis	A0ACM8FK32	LOC8023245	A0ACM8FK32	0	1	homeobox protein dve-1	
+A0ACM8FK32_IXOSC	ixodes-scapularis	A0ACM8FK32	LOC8023245	A0ACM8FK32	0	1		
+A0ACM8FP40	ixodes-scapularis	A0ACM8FP40	La	A0ACM8FP40	0	1	La autoantigen-like	
+A0ACM8FP40_IXOSC	ixodes-scapularis	A0ACM8FP40	La	A0ACM8FP40	0	1		
+A0ACM8FPG9	ixodes-scapularis	A0ACM8FPG9	LOC121834205	A0ACM8FPG9	0	48	Uncharacterized protein	
+A0ACM8FPG9_IXOSC	ixodes-scapularis	A0ACM8FPG9	LOC121834205	A0ACM8FPG9	0	48		
+A0ACM8FR42	ixodes-scapularis	A0ACM8FR42	LOC121834503	A0ACM8FR42	6	48	DUF6570 domain-containing protein	
+A0ACM8FR42_IXOSC	ixodes-scapularis	A0ACM8FR42	LOC121834503	A0ACM8FR42	6	48		
+A0ACM8FRL5	ixodes-scapularis	A0ACM8FRL5	LOC121834679	A0ACM8FRL5	0	1	Synaptic plasticity regulator PANTS	
+A0ACM8FRL5_IXOSC	ixodes-scapularis	A0ACM8FRL5	LOC121834679	A0ACM8FRL5	0	1		
+A0ACM8FT31	ixodes-scapularis	A0ACM8FT31	fh	A0ACM8FT31	8	48	ferroxidase	
+A0ACM8FT31_IXOSC	ixodes-scapularis	A0ACM8FT31	fh	A0ACM8FT31	8	48		
+A0ACM8FT42	ixodes-scapularis	A0ACM8FT42	mdlc	A0ACM8FT42	0	1	RING finger protein mdlc	
+A0ACM8FT42_IXOSC	ixodes-scapularis	A0ACM8FT42	mdlc	A0ACM8FT42	0	1		
+A0ACM8FU44	ixodes-scapularis	A0ACM8FU44	LOC121832986	A0ACM8FU44	7	48	Uncharacterized protein	
+A0ACM8FU44_IXOSC	ixodes-scapularis	A0ACM8FU44	LOC121832986	A0ACM8FU44	7	48		
+A0ACM8FV50	ixodes-scapularis	A0ACM8FV50	LOC115315548	A0ACM8FV50	5	48	RRP15-like protein	
+A0ACM8FV50_IXOSC	ixodes-scapularis	A0ACM8FV50	LOC115315548	A0ACM8FV50	5	48		
+A0ACM8FWD6	ixodes-scapularis	A0ACM8FWD6	LOC8044070	A0ACM8FWD6	0	48	Methylthioribose-1-phosphate isomerase	
+A0ACM8FWD6_IXOSC	ixodes-scapularis	A0ACM8FWD6	LOC8044070	A0ACM8FWD6	0	48		
+A0ACM8FYH1	ixodes-scapularis	A0ACM8FYH1	LOC8036483	A0ACM8FYH1	0	1	Protein KTI12 homolog	
+A0ACM8FYH1_IXOSC	ixodes-scapularis	A0ACM8FYH1	LOC8036483	A0ACM8FYH1	0	1		
+A0ACM8G090	ixodes-scapularis	A0ACM8G090	CPSF1	A0ACM8G090	0	1	Cleavage and polyadenylation specificity factor subunit 1	
+A0ACM8G090_IXOSC	ixodes-scapularis	A0ACM8G090	CPSF1	A0ACM8G090	0	1		
+A0ACM8G0A6	ixodes-scapularis	A0ACM8G0A6	LOC121836740	A0ACM8G0A6	0	1	Polycomb protein esc	
+A0ACM8G0A6_IXOSC	ixodes-scapularis	A0ACM8G0A6	LOC121836740	A0ACM8G0A6	0	1		
+A0ACM8G0M2	ixodes-scapularis	A0ACM8G0M2	LOC8033214	A0ACM8G0M2	0	1	N(6)-adenosine-methyltransferase non-catalytic subunit METTL	
+A0ACM8G0M2_IXOSC	ixodes-scapularis	A0ACM8G0M2	LOC8033214	A0ACM8G0M2	0	1		
+A0ACM8G1J2	ixodes-scapularis	A0ACM8G1J2	LOC115310104	A0ACM8G1J2	0	1	bromodomain-containing protein 3	
+A0ACM8G1J2_IXOSC	ixodes-scapularis	A0ACM8G1J2	LOC115310104	A0ACM8G1J2	0	1		
+A0ACM8G1N7	ixodes-scapularis	A0ACM8G1N7	His2Av	A0ACM8G1N7	0	1	Histone H2A	
+A0ACM8G1N7_IXOSC	ixodes-scapularis	A0ACM8G1N7	His2Av	A0ACM8G1N7	0	1		
+A0ACM8G1V1	ixodes-scapularis	A0ACM8G1V1	Ctr1A	A0ACM8G1V1	4	48	Copper transport protein	
+A0ACM8G1V1_IXOSC	ixodes-scapularis	A0ACM8G1V1	Ctr1A	A0ACM8G1V1	4	48		
+A0ACM8G2D3	ixodes-scapularis	A0ACM8G2D3	LOC8031167	A0ACM8G2D3	0	1	K Homology domain-containing protein	
+A0ACM8G2D3_IXOSC	ixodes-scapularis	A0ACM8G2D3	LOC8031167	A0ACM8G2D3	0	1		
+A0ACM8G2K0	ixodes-scapularis	A0ACM8G2K0	LOC8024116	A0ACM8G2K0	4	49	Carboxylesterase type B domain-containing protein	
+A0ACM8G2K0_IXOSC	ixodes-scapularis	A0ACM8G2K0	LOC8024116	A0ACM8G2K0	4	49		
+A0ACM8G2U0	ixodes-scapularis	A0ACM8G2U0	LOC8041314	A0ACM8G2U0	0	1	Sphingomyelin synthase-like domain-containing protein	
+A0ACM8G2U0_IXOSC	ixodes-scapularis	A0ACM8G2U0	LOC8041314	A0ACM8G2U0	0	1		
+A0ACM8G3U6	ixodes-scapularis	A0ACM8G3U6	LOC120842420	A0ACM8G3U6	0	1	G1/S-specific cyclin-D3	
+A0ACM8G3U6_IXOSC	ixodes-scapularis	A0ACM8G3U6	LOC120842420	A0ACM8G3U6	0	1		
+A0ACM8G595	ixodes-scapularis	A0ACM8G595	LOC115327145	A0ACM8G595	0	1	THAP-type domain-containing protein	
+A0ACM8G595_IXOSC	ixodes-scapularis	A0ACM8G595	LOC115327145	A0ACM8G595	0	1		
+A0ACM8G617	ixodes-scapularis	A0ACM8G617	LOC115332430	A0ACM8G617	1	48	Sugar transporter SWEET1	
+A0ACM8G617_IXOSC	ixodes-scapularis	A0ACM8G617	LOC115332430	A0ACM8G617	1	48		
+A0ACM8G6D8	ixodes-scapularis	A0ACM8G6D8	LOC121837837	A0ACM8G6D8	9	48	BACK domain-containing protein	
+A0ACM8G6D8_IXOSC	ixodes-scapularis	A0ACM8G6D8	LOC121837837	A0ACM8G6D8	9	48		
 A0ACM8PY75	fly	FBgn0050280	CG30280	A0ACM8PY75	15	243		
 A0ACM8Q146	virus	A0ACM8Q146	n	A0ACM8Q146	1	6	A0ACM8Q146_9MONO	
 A0ACM8Q1A0	virus	A0ACM8Q1A0	E3	A0ACM8Q1A0	2	36	A0ACM8Q1A0_ADE01	

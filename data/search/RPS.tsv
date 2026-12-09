@@ -109,6 +109,7 @@ RPS12	dictyostelium-discoideum	Q54PX9	rps12	Q54PX9	23	263	Small ribosomal subuni
 RPS12	fly	FBgn0286213	RpS12	P80455	38	358	Small ribosomal subunit protein eS12 (40S ribosomal protein 	
 RPS12	glycine-max	M1FIQ5	rps12	M1FIQ5	90	1750	Ribosomal protein S12	
 RPS12	human	P25398	RPS12	P25398	49	715	Small ribosomal subunit protein eS12 (40S ribosomal protein 	
+RPS12	ixodes-scapularis	A0ACM8ERK0	RpS12	A0ACM8ERK0	0	1	40S ribosomal protein S12	
 RPS12	methanocaldococcus-jannaschii	P54062	rps12	P54062	3	86	Small ribosomal subunit protein uS12	
 RPS12	mus-musculus	P63323	Rps12	P63323	15	377	Small ribosomal subunit protein eS12	
 RPS12	oryza-sativa-subsp-japonica	P28520	RPS12	P28520	55	1100	Small ribosomal subunit protein uS12m	
@@ -139,6 +140,7 @@ RPS13	dictyostelium-discoideum	Q54PH8	rps13	Q54PH8	10	254	Small ribosomal subuni
 RPS13	fly	FBgn0010265	RpS13	Q03334	67	410	Small ribosomal subunit protein uS15 (40S ribosomal protein 	
 RPS13	glycine-max	P62302	RPS13	P62302	91	2076	Small ribosomal subunit protein uS15	
 RPS13	human	P62277	RPS13	P62277	78	1187	Small ribosomal subunit protein uS15 (40S ribosomal protein 	
+RPS13	ixodes-scapularis	A0ACM8E070	RpS13	A0ACM8E070	0	1	Small ribosomal subunit protein uS15	
 RPS13	methanocaldococcus-jannaschii	P54019	rps13	P54019	4	84	Small ribosomal subunit protein uS13	
 RPS13	mus-musculus	P62301	Rps13	P62301	33	520	Small ribosomal subunit protein uS15	
 RPS13	oryza-sativa-subsp-japonica	Q8HCP0	rps13	Q8HCP0	31	887	Small ribosomal subunit protein uS13m	
@@ -340,6 +342,7 @@ RPS20	cladophialophora-carrionii	A0A1C1CHD3	rps20	A0A1C1CHD3	23	336	40S ribosoma
 RPS20	dictyostelium-discoideum	Q54Y41	rps20	Q54Y41	14	238	Small ribosomal subunit protein uS10	
 RPS20	fly	FBgn0019936	RpS20	P55828	49	415	Small ribosomal subunit protein uS10 (40S ribosomal protein 	
 RPS20	human	P60866	RPS20	P60866	50	903	Small ribosomal subunit protein uS10 (40S ribosomal protein 	
+RPS20	ixodes-scapularis	A0ACM8DI56	RpS20	A0ACM8DI56	0	1	Small ribosomal subunit protein uS10	
 RPS20	mus-musculus	P60867	Rps20	P60867	19	484	Small ribosomal subunit protein uS10	
 RPS20	oryza-sativa-subsp-japonica	P35686	RPS20	P35686	56	1090	Small ribosomal subunit protein uS10	
 RPS20	rattus-norvegicus	A0A0H2UHG7	Rps20	A0A0H2UHG7	18	359	Small ribosomal subunit protein uS10	
@@ -451,6 +454,7 @@ RPS27	candida-albicans-237561	A0A1D8PTI7	RPS27	A0A1D8PTI7	8	208	Small ribosomal 
 RPS27	dictyostelium-discoideum	Q8T1V4	rps27	Q8T1V4	13	247	Small ribosomal subunit protein eS27	
 RPS27	fly	FBgn0039300	RpS27	Q9VBU9	63	362	40S ribosomal protein S27	
 RPS27	human	P42677	RPS27	P42677	88	973	Small ribosomal subunit protein eS27 (40S ribosomal protein 	
+RPS27	ixodes-scapularis	A0ACM8DPR2	RpS27	A0ACM8DPR2	0	1	40S ribosomal protein S27	
 RPS27	mus-musculus	Q6ZWU9	Rps27	Q6ZWU9	16	304	Small ribosomal subunit protein eS27	
 RPS27	rattus-norvegicus	Q71TY3	Rps27	Q71TY3	28	501	Small ribosomal subunit protein eS27	
 RPS27	schizosaccharomyces-pombe	O74330	rps27	O74330	11	284	Small ribosomal subunit protein eS27	
@@ -614,6 +618,7 @@ RPS6	dictyostelium-discoideum	Q54UU3	rps6	Q54UU3	22	265	Small ribosomal subunit 
 RPS6	fly	FBgn0261592	RpS6	P29327	87	430	Small ribosomal subunit protein eS6 (40S ribosomal protein S	
 RPS6	glycine-max	B2BF98	RPS6	B2BF98	112	1441	40S ribosomal protein S6	
 RPS6	human	P62753	RPS6	P62753	84	1181	Small ribosomal subunit protein eS6 (40S ribosomal protein S	
+RPS6	ixodes-scapularis	A0ACM8E2C1	RpS6	A0ACM8E2C1	0	1	40S ribosomal protein S6	
 RPS6	leishmania-infantum	A4HZI4	RPS6	A4HZI4	37	316	40S ribosomal protein S6	
 RPS6	mus-musculus	P62754	Rps6	P62754	44	567	Small ribosomal subunit protein eS6	
 RPS6	rattus-norvegicus	M0RD75	Rps6	M0RD75	48	622	40S ribosomal protein S6	

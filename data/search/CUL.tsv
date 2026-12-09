@@ -32,6 +32,7 @@ CUL2	zebrafish	A0A8M9P612	cul2	A0A8M9P612	29	150	Cullin-2
 CUL2_HUMAN	human	Q13617	CUL2	Q13617	109	856		
 CUL3	fly	FBgn0261268	Cul3	Q8IP45	35	216	Cullin 3, isoform F (FI19425p1)	
 CUL3	human	Q13618	CUL3	Q13618	230	2428	Cullin-3 (CUL-3)	
+CUL3	ixodes-scapularis	A0ACM8DSR5	Cul3	A0ACM8DSR5	0	1	Cullin family profile domain-containing protein	
 CUL3	mus-musculus	Q9JLV5	Cul3	Q9JLV5	83	297	Cullin-3	
 CUL3	rattus-norvegicus	B5DF89	Cul3	B5DF89	83	305	Cullin-3	
 CUL3	schizosaccharomyces-pombe	Q09760	cul3	Q09760	6	55	Cullin-3	

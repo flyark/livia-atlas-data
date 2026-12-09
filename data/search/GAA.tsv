@@ -5,6 +5,7 @@ GAA	rattus-norvegicus	Q6P7A9	Gaa	Q6P7A9	1	25	Lysosomal alpha-glucosidase
 GAA1	cladophialophora-carrionii	A0A1C1CX79	GAA1	A0A1C1CX79	2	4	GPI transamidase component GAA1	
 GAA1	fly	FBgn0029818	GAA1	Q9W464	11	77	Glycosylphosphatidylinositol anchor attachment 1	
 GAA1	human	O43292	GPAA1	O43292	7	125		
+GAA1	ixodes-scapularis	A0ACM8E7M0	GAA1	A0ACM8E7M0	4	48	GPI-anchor transamidase component GPAA1	
 GAA1	leishmania-infantum	A4HZI7	GAA1	A4HZI7	1	1	Putative GPI transamidase component GAA1	
 GAA1	schizosaccharomyces-pombe	Q9US48	gaa1	Q9US48	2	4	GPI transamidase component gaa1	
 GAA1	yeast	P39012	GAA1	P39012	2	13	GPI transamidase component GAA1	

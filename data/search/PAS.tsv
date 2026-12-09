@@ -47,6 +47,7 @@ PASI2	fly	FBgn0037680	pasi2	Q9VHF5	1	5	LD42595p (Pasiflora 2, isoform A) (Pasifl
 PASIFLORA	fly	FBgn0037680	pasi2	Q9VHF5	1	5	LD42595p (Pasiflora 2, isoform A) (Pasiflora 2, isoform B) (	w
 PASIFLORA	fly	FBgn0038545	pasi1	Q9VEF6	1	7	Pasiflora 1, isoform A (Pasiflora 1, isoform B) (RE54605p)	w
 PASILLA	fly	FBgn0261552	ps	A0A0B4KGY6	1	31	RNA-binding protein Pasilla	w
+PASILLA	ixodes-scapularis	A0ACM8EAP4	pasilla	A0ACM8EAP4	0	1	K Homology domain-containing protein	
 PASK	fly	FBgn0034950	Pask	Q95SH0	265	1146	non-specific serine/threonine protein kinase (EC 2.7.11.1)	
 PASK	human	Q96RG2	PASK	Q96RG2	27	242	PAS domain-containing serine/threonine-protein kinase (PAS-k	
 PASK	human	Q9UEW8	STK39	Q9UEW8	186	1405		

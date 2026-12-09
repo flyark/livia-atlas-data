@@ -43,6 +43,7 @@ SRP19	dictyostelium-discoideum	Q554G7	srp19	Q554G7	3	106	Signal recognition part
 SRP19	fly	FBgn0015298	Srp19	P49963	11	148	Signal recognition particle 19 kDa protein (SRP19)	w
 SRP19	fly	FBgn0015298	Srp19	P49963	11	148	Signal recognition particle 19 kDa protein (SRP19)	w
 SRP19	human	P09132	SRP19	P09132	28	331	Signal recognition particle 19 kDa protein (SRP19)	
+SRP19	ixodes-scapularis	A0ACM8DWG2	Srp19	A0ACM8DWG2	0	1	signal recognition particle 19	
 SRP19	methanocaldococcus-jannaschii	Q58440	srp19	Q58440	6	33	Signal recognition particle 19 kDa protein	
 SRP19	mus-musculus	Q9D7A6	Srp19	Q9D7A6	2	151	Signal recognition particle 19 kDa protein	
 SRP19	oryza-sativa-subsp-japonica	P49964	SRP19	P49964	28	401	Signal recognition particle 19 kDa protein	

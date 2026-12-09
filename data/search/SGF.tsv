@@ -17,6 +17,7 @@ SGF14P	glycine-max	Q9M5K7	SGF14P	Q9M5K7	7	97	14-3-3 protein SGF14p
 SGF14Q	glycine-max	I1KMD3	SGF14Q	I1KMD3	10	96	14-3-3 domain-containing protein	
 SGF29	fly	FBgn0050390	Sgf29	Q9W2I4	23	68	FI01566p (SAGA-associated factor 29kDa, isoform A) (SAGA-ass	
 SGF29	human	Q96ES7	SGF29	Q96ES7	46	289	SAGA-associated factor 29 (Coiled-coil domain-containing pro	
+SGF29	ixodes-scapularis	A0ACM8DYW4	Sgf29	A0ACM8DYW4	0	1	SGF29 C-terminal domain-containing protein	
 SGF29	mus-musculus	Q9DA08	Sgf29	Q9DA08	4	62	SAGA-associated factor 29	
 SGF29	rattus-norvegicus	P0C606	Sgf29	P0C606	5	68	SAGA-associated factor 29	
 SGF29	schizosaccharomyces-pombe	Q9USW9	sgf29	Q9USW9	4	37	SAGA complex subunit Sgf29	

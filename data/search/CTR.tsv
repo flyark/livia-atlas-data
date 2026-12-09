@@ -3,6 +3,7 @@ CTR1	arabidopsis-thaliana	Q05609	CTR1	Q05609	3	15	Serine/threonine-protein kinas
 CTR1	human	O15431	SLC31A1	O15431	12	214		
 CTR1	yeast	P49573	CTR1	P49573	0	10	Copper transport protein CTR1	
 CTR1A	fly	FBgn0062413	Ctr1A	M9NE97	3	22	Copper transport protein	
+CTR1A	ixodes-scapularis	A0ACM8G1V1	Ctr1A	A0ACM8G1V1	4	48	Copper transport protein	
 CTR1B	fly	FBgn0062412	Ctr1B	Q9VHS6	9	53	Copper transport protein	
 CTR1C	fly	FBgn0062411	Ctr1C	Q9VA22	1	5	Copper transport protein	
 CTR1_HUMAN	human	P30825	SLC7A1	P30825	9	263		
